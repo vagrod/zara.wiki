@@ -56,7 +56,7 @@ public class GameController : MonoBehaviour, IGameController {
 That's all. Zara is totally ready.
 What is going on here?
 
-`IGameController` provides Zara with information about current in-game time, to the player status and weather description, and also to couple of other interesting objects:
+`IGameController` provides Zara with information about current in-game time, player status and weather description, and also about couple of other interesting objects:
 
 `BodyStatusController` - this object contains information about clothes character is wearing, and body appliances like bandages and splints.
 
