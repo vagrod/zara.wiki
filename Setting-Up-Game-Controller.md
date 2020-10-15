@@ -1,0 +1,65 @@
+`IGameController` interface provides Zara with access to the [player status](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status) and [weather description](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Desctiption).
+
+We need to implement `IGameController` and initialize the engine from there (I'll be using Unity syntax here as an example):
+
+``` csharp
+public class GameController : MonoBehaviour, IGameController {
+
+    private DateTime _dateTime;
+
+    private PlayerStatus _player;
+
+    private BodyStatusController _body;
+
+    private WeatherDescription _weather;
+
+    private HealthController _health;
+
+    private InventoryController _inventory;
+
+    private TimesOfDay _timeOfDay;
+
+    void Start()
+    {
+        /* Zara Initialization code start =======>> */
+
+        ZaraEngine.Helpers.InitializeRandomizer((a, b) => UnityEngine.Random.Range(a, b));
+
+        _dateTime = DateTime.Now;
+        _timeOfDay = TimesOfDay.Evening;
+        _health = new HealthController(this);
+        _body = new BodyStatusController(this);
+        _weather = new WeatherDescription();
+        _player = new PlayerStatus();
+        _inventory = new InventoryController(this);
+
+        ClothesGroups.Initialize(this);
+
+        _body.Initialize();
+        _health.Initialize();
+
+        /* <<======= Zara Initialization code end */
+    }
+
+    void Update()
+    {
+        /* These two calls are required by Zara */
+        
+        _body.Check(Time.deltaTime);
+        _health.Check(Time.deltaTime);
+    }
+}
+```
+
+That's all. Zara is totally ready.
+What is going on here?
+
+`IGameController` provides Zara with information about current in-game time, to the player status and weather description, and also to couple of other interesting objects:
+
+`BodyStatusController` - this object contains information about clothes character is wearing, and body appliances like bandages and splints.
+
+`InventoryController`  - this object gives full access to character's inventory. More on it (here)
+
+`HealthController`     - health engine. Contains information about current health status
+
+`TimesOfDay`           - current time of day: is it morning, night, evening or day
