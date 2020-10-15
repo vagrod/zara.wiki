@@ -15,4 +15,4 @@ So, first thing we should do is to implement two interfaces:
 After that we need to create an implementation of `IGameController` interface, as it shown [here](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)
 
 
-After that we can easily access character's health with `_health` field, inventory with '_inventory' field, clothes and appliances with '_body' field -- and use it in the game how we want.
+After that we can easily access character's health with `_health` field, inventory with `_inventory` field, clothes and appliances with `_body` field -- and use it in the game how we want.
