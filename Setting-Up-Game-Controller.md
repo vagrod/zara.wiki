@@ -63,3 +63,5 @@ What is going on here?
 `HealthController`     - health engine. Contains information about current health status
 
 `TimesOfDay`           - current time of day: is it morning, night, evening or day
+
+`InitializeRandomizer` method gives the engine randomizer. You can use any of them, in this example it is using Unity's. It must be range-kind function that takes two ints and returns a random one between them.
