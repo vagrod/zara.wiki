@@ -47,6 +47,8 @@ public class GameController : MonoBehaviour, IGameController {
         
         _body.Check(Time.deltaTime);
         _health.Check(Time.deltaTime);
+
+        // Here should be your logic to progress _dateTime: Zara will not work if time is staying still
     }
 }
 ```
