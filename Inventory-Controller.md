@@ -68,8 +68,8 @@ IInventoryItem
 ```
 All "infinite" items implement **IInventoryInfiniteItem** interface and will not be wasted by **InventoryController**. Every particular inventory item is descendant of one of these base classes.\
 Some classes treated in a special manner and have additional properties:
-- **FoodItemBase** -- tells that the item is a food. This will trigger spoil mechanism and this item will be separated in UI in two -- "good" and "spoiled" -- groups. See section **Using Food Items** below. Items of this kind are scannable.
-- **WaterVesselItemBase** -- tells that the item is a water vessel, like flask. This item has doses of water inside, and will trigger "_safe-unsafe_" mechanics, for example, when user collects raw water in a flask that has disinfected water in it. This item is infinite, but can be empty "inside". Items of this kind are scannable.
+- **FoodItemBase** -- tells that the item is a food. This will trigger spoil mechanism and you, for example, can separate it in two in your UI -- "good" and "spoiled" -- groups. See section **Using Food Items** below.
+- **WaterVesselItemBase** -- tells that the item is a water vessel, like flask. This item has doses of water inside, and will trigger "_safe-unsafe_" mechanics, for example, when user collects raw water in a flask that has disinfected water in it. This item is infinite, but can be empty "inside".
 - **InventoryMedicalItemBase** -- describes medical item in general. Every medical item can be **Consumable** (like pills), **Appliance** (like bandage) or **Combinatory** (like bottle of epinephrine or empty syringe), in which case it can't be used directly. 
 
 ## Using Food Items
