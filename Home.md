@@ -1,4 +1,4 @@
-Zara survival engine was inspired by Robinson's Requiem survival game from mid 90's.
+Zara Survival Engine was inspired by Robinson's Requiem survival game from the mid 90's.
 The name of the engine is a reference to Robinson's Requiem where the name of the planet where all the events are taking place is Zarathustra.
 
 
