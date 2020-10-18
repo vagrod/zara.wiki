@@ -8,7 +8,7 @@ Clothes inventory items are derived from the **ClothesItemBase** and have the fo
 
 ### What are Clothes Groups?
 These are sets of particular clothing that is treated as an completed set. For example, if you wear **everything** made from fur, you get the Fur Clothing set -- in other words, Clothes Groups are grouping particular clothes together to give player additional bonuses: additional cold- and water resistance.\
-These are described in a **ZaraEngine.Inventory.ClothesGroups** class, like this:\
+These are described in a **ZaraEngine.Inventory.ClothesGroups** class, like this:
 ``` csharp
 Groups = new List<ClothesGroup>(new[]
 {
