@@ -7,4 +7,4 @@ Here are the links to the most common answers to the most common questions about
 
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
 
-[How To Work With Inventory Engine](https://github.com/vagrod/zara/wiki/Inventory-Controller)
+[How To Work With Inventory and Use Crafting](https://github.com/vagrod/zara/wiki/Inventory-Controller)
