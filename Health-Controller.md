@@ -58,7 +58,7 @@ This class contains the following sub-controllers:
 - High pressure
 - Intense running
 
-###Other submodules are triggering these game events:
+### Other submodules are triggering these game events:
 
 **Environmental deaths:**
 
