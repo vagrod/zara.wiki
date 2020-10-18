@@ -41,9 +41,9 @@ This class also contains constants for commonly used item names: **CommonTools**
 ## Inventory Items
 Every inventory item is based on **IInventoryItem** interface (normally, **InventoryItemBase** class or its descender).\
 Members of **IInventoryItem**:
-- **Name** -- name of the item. This name will be used to get item image and localized name string.
+- **Name** -- name of the item. This name can be used to get item image and localized name string.
 - **Count** of the items of this kind in the inventory
-- **Type** of an item. It can be **Organic**, **Tool**, **Handheld** and/or **Medical**. This property tells, in which sections in UI this item will be displayed, and how this item will be treated by [health engine](https://github.com/vagrod/zara/wiki/Health-Controller) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
+- **Type** of an item. It can be **Organic**, **Tool**, **Handheld** and/or **Medical**. This property may tell you, in which section in UI this item you should display, and how this item should be treated by the [health engine](https://github.com/vagrod/zara/wiki/Health-Controller) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
 - **WeightGrammsPerUnit** -- self-explanatory. Describes weight of a single unit of an item.
 
 There are several base classes that fill **Type** property for you. Here is hierarchy of base classes:
