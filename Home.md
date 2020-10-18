@@ -1,1 +1,8 @@
-Welcome to the zara wiki!
+Zara survival engine was inspired by Robinson's Requiem survival game from mid 90's.
+The name of the engine is a reference to Robinson's Requiem where the name of the planet where all the events are taking place is Zarathustra.
+
+
+Here are the links to the most common answers to the most common questions about using the engine:
+
+
+[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
