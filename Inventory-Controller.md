@@ -80,7 +80,6 @@ If you want to get any food item from inventory controller using **GetByName** m
 - **GetByName will never return instance of a food item from Items collection**. New object will always be returned for any **FoodItemBase**.
 - If you call **GetByName** with its **OriginalName** (like "Meat" for example), you will get a new instance of "Meat" that will have a **Count = total "Meat" count minus spoiled portion** and **IsSpoiled = false**. I.e. you will always get only "fresh" "Meat" count.
 - If you want to get spoiled food item, you must call **GetByName** with **OriginalName + FoodItemBase.SpoiledPostfix** (like **"Meat$Spoiled"**). In that case you will get a new instance of "Meat" which **Count = spoiled portion only** and **IsSpoiled = true**.
-- For "**ExtinguishFire**" key, **GetByName** will return first water vessel which contain at least one dose of water. 
 
 ## Using Water Items
 Every water vessel item must inherit **WaterVesselItemBase** base class. Every water vessel has capacity (how much water -- "doses" -- it can contain), current water level (how many water doses left), and **IsSafe** flag that tells you, whether this water is drinkable or not (was it disinfected or boiled, or not). Additionally, every water vessel has vessel weight itself, water "dose" weight, date-dime of last fill-in, date-time of last disinfection (or boiling), **IsFull** flag, and three methods:\
