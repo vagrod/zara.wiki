@@ -117,7 +117,7 @@ Combination can be described to be handled with a **special action**, like
 ``` csharp
 CombinatoryItemBuilder<Flask>.Is<Flask>().Plus<DisinfectingPellets>().WithSpecialAction(ItemsCombination.SpecialActions.DisinfectWater).AvailableWhen(items => !ItemByType<Flask>(items).IsSafe),
 ```
-Special actions list is described by **ItemsCombination.SpecialActions** enum. Availability function will be called each time user triggers combination in UI, and if false, combination will not be shown (like in this example special action of disinfecting flask of water will be available only if flask contain unsafe water).\
+Special actions list is described by **ItemsCombination.SpecialActions** enum. Availability function will be called each time user triggers combination in UI, and if false, combination will not be shown (like in this example special action of disinfecting flask of water will be available only if flask contains unsafe water).
 
 The action itself should be handled in **InventorySpecialActionsProcessor** class in **ProcessAction** method, which is called automatically by **InventoryController** when **TryCombine** method is called and special action is assigned to a combination.
 
