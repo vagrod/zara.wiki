@@ -17,7 +17,6 @@ This class has public methods:
 - **CountOf**
 - **TryCombine**
 - **TryUse**
-- **GetItemDescription**
 - **GetItemCompleteName**
 
 **AddItem** adds a given item to inventory and rebuilds cache.
@@ -34,8 +33,6 @@ This class has public methods:
 
 **TryUse** method returns **ItemUseResult**. It uses given inventory item. Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **ItemUseResult** anyway. This method will handle water vessels correctly and will notify [Health Engine](https://github.com/vagrod/zara/wiki/Health-Controller) about item consumption if item is a consumable (which will notify **ConsumablesSideEffectsController**, every disease monitor, every active disease and injury stage, and every active **ConsumableTimedTreatment** node as a result). Item that implements **IInventoryInfiniteItem**  interface will not be affected. 
 See **Using Food Items** section below to read about special cases for **FoodItemBase**.
-
-**GetItemDescription** will return user-friendly string describing giving item for use in UI. It will check user settings and will use according metrics system for weight.
 
 **GetItemCompleteName** will return full name of an item including all special postfixes (usually, for resources lookup).
 
