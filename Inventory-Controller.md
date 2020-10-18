@@ -86,7 +86,7 @@ Every water vessel item must inherit **WaterVesselItemBase** base class. Every w
 **FillUp** method makes this vessel full of unsafe water, sets last fill time, and nulls last disinfection time.\
 **DrinkOnce** method decreases water-doses-left count by 1.\
 **Disinfect** method makes water drinkable (safe) and sets last disinfection time.\
-Every water vessel has its **Name** and **NamePostfix**. Name is used to identify item in the inventory, as usual, and **NamePostfix** is used to get water-vessel-state-related images and localization strings (**[Item name + $ + Safe/Unsafe + Current doses left]**: like **"Flask$Unsafe3"**). To get full item name, use **InventoryController.GetItemCompleteName** method.
+Every water vessel has its **Name** and **NamePostfix**. Name can be used to identify item in the inventory, as usual, and **NamePostfix** is used to get water-vessel-state-related images and localization strings (**[Item name + $ + Safe/Unsafe + Current doses left]**: like **"Flask$Unsafe3"**). To get full item name, use **InventoryController.GetItemCompleteName** method.
 
 ## Medical Consumables Groups
 By design, many medical pills can be replaces with some food items (plants or something else). For this purpose **MedicalConsumablesGroup** class exist. It describes list of consumable items that are treated identically by **ConsumableTimedTreatment** (for healing a disease) and other nodes.\
