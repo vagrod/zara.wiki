@@ -23,7 +23,7 @@ This class contains the following sub-controllers:
 - **InventoryHealthEffectsController**
 - **ActiveMedicalAgentsMonitorsNode**
 
-###HealthController triggers the following game events:
+### HealthController triggers the following game events:
 
 **Health-related deaths (from natural causes):**
 - Disease death
