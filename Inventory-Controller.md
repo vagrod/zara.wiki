@@ -32,7 +32,7 @@ This class has public methods:
 
 **TryCombine** executes given items combination, adds resulted item to inventory using **AddItem** method, and returns **InventoryCombinatoryResult**.  Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **InventoryCombinatoryResult** anyway. Items that implement **IInventoryInfiniteItem**  interface will not be affected.
 
-**TryUse** method returns **ItemUseResult**. It uses given inventory item. Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **ItemUseResult** anyway. This method will handle water vessels correctly and will notify [Health Engine](https://github.com/vagrod/zara/wiki/HealthController) about item consumption if item is a consumable (which will notify **ConsumablesSideEffectsController**, every disease monitor, every active disease and injury stage, and every active **ConsumableTimedTreatment** node as a result). Item that implements **IInventoryInfiniteItem**  interface will not be affected. 
+**TryUse** method returns **ItemUseResult**. It uses given inventory item. Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **ItemUseResult** anyway. This method will handle water vessels correctly and will notify [Health Engine](https://github.com/vagrod/zara/wiki/Health-Controller) about item consumption if item is a consumable (which will notify **ConsumablesSideEffectsController**, every disease monitor, every active disease and injury stage, and every active **ConsumableTimedTreatment** node as a result). Item that implements **IInventoryInfiniteItem**  interface will not be affected. 
 See **Using Food Items** section below to read about special cases for **FoodItemBase**.
 
 **GetItemDescription** will return user-friendly string describing giving item for use in UI. It will check user settings and will use according metrics system for weight.
@@ -46,7 +46,7 @@ Every inventory item is based on **IInventoryItem** interface (normally, **Inven
 Members of **IInventoryItem**:
 - **Name** -- name of the item. This name will be used to get item image and localized name string.
 - **Count** of the items of this kind in the inventory
-- **Type** of an item. It can be **Organic**, **Tool**, **Handheld** and/or **Medical**. This property tells, in which sections in UI this item will be displayed, and how this item will be treated by [health engine](https://github.com/vagrod/zara/wiki/HealthController) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
+- **Type** of an item. It can be **Organic**, **Tool**, **Handheld** and/or **Medical**. This property tells, in which sections in UI this item will be displayed, and how this item will be treated by [health engine](https://github.com/vagrod/zara/wiki/Health-Controller) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
 - **WeightGrammsPerUnit** -- self-explanatory. Describes weight of a single unit of an item.
 
 There are several base classes that fill **Type** property for you. Here is hierarchy of base classes:
