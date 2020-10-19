@@ -2,7 +2,7 @@ _All `_gc` references in these examples are instances of a [IGameController](htt
 
 More about crafting and inventory engine [here](https://github.com/vagrod/zara/wiki/Inventory-Controller)
 
-Let's say you have an item (**InventoryItemBase** of some sort) selected in your inventory IU, and user pressed USE.\
+Let's say you have an item (**InventoryItemBase** of some sort) selected in your inventory UI, and user pressed USE.\
 You need to call the Inventory Controller:
 ``` csharp
 var usageResult = _gc.Inventory.TryUse(item, checkOnly: false);
