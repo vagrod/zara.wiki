@@ -24,7 +24,7 @@ var availabilityResult = _gc.Inventory.CheckCombinationForResourcesAvailability(
 ```
 The **Result** property of `availabilityResult` contains what we need: a value from the **InventoryCombinatoryResult.CombinatoryResult** enum. We can check it:
 ``` csharp
-if(resourcesCheckResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
+if(availabilityResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
 ...
 ```
 After that let user select combination that he is allowed to produce.
