@@ -31,10 +31,13 @@ To get fresh food item of a particular type from the inventory, call
 ``` csharp
 var freshMeat = _gc.Inventory.GetByName("Meat");
 ```
+You'll get the **new instance** of requested food item with **Count**=count of fresh pieces.
+
 To get spoiled food item, call
 ``` csharp
 var spoiledMeat = _gc.Inventory.GetByName($"Meat{FoodItemBase.SpoiledPostfix}");
 ```
+You'll get the **new instance** of requested food item with **Count**=count of spoiled pieces.\
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 #### If fresh item using requested
 Item from a fresh group is taken, and fresh group items count inside this inventory item decremented.\
