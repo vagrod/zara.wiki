@@ -80,7 +80,6 @@ This class contains the following sub-controllers:
 - **IsInventoryOverload** (readonly)
 - **OxygenLevel** (readonly)
 - **UnconsciousMode**
-- **BodyAppliances**
 - **Medicine**
 
 **UnconsciousMode** can be set from outside. If true, this flag tells **HealthController** to trigger **UnconsciousMode** behavior (this property is true when player is sleeping for example).
