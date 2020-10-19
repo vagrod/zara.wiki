@@ -28,6 +28,7 @@ if(availabilityResult.Result == InventoryCombinatoryResult.CombinatoryResult.All
 ...
 ```
 After that let user select combination that he is allowed to produce.
+
 3. Craft the thing
 With `combinationId` selected by user in hand, we can do actual crafting:
 ``` csharp
