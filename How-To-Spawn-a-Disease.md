@@ -16,7 +16,7 @@ var disease = new ZaraEngine.Diseases.VenomPoisoning();
 var timeWhenBecomeActive = _gc.WorldTime.Value;
 var injuryThatCausedDesease = new ZaraEngine.Injuries.ActiveInjury(_gc, typeof(ZaraEngine.Injuries.LightCut), BodyParts.LeftForearm, timeWhenBecomeActive);
 
-_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
+_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(_gc, disease, timeWhenBecomeActive));
 
 // Don't forget to add this injury to your health state as well
 _gc.Hhealth.Status.ActiveInjuries.Add(injuryThatCausedDesease);
