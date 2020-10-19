@@ -1,5 +1,5 @@
 Warmth level describes, how warm our character feels. This score depends on:
-- Weather Temperature
+- Air Temperature
 - Wind Speed
 - Player's Wetness Level
 - Cold Resistance of your clothes
