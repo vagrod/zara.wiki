@@ -1,6 +1,6 @@
 How the state managing engine works, [see here](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load)).
 
-### If you are adding new inventory item
+### If you are adding a new inventory item
 If you are adding new inventory items and those are descendants of any of existing inventory items base classes without any alterations, then you do not need to do anything extra. They will be saved and loaded automatically correctly.
 
 ### If you are adding a new disease
