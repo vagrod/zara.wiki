@@ -12,7 +12,8 @@ Here are the links to the most common answers to the most common questions about
 
 How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... Spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)\
-&nbsp;&nbsp;&nbsp;&nbsp;[... Spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)
+&nbsp;&nbsp;&nbsp;&nbsp;[... Spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)\
+&nbsp;&nbsp;&nbsp;&nbsp;[... Use Crafting](https://github.com/vagrod/zara/wiki/How-to-Combine-Items)
 
 [How Health Engine Works](https://github.com/vagrod/zara/wiki/Health-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Diseases Work](https://github.com/vagrod/zara/wiki/Diseases)\
