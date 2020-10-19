@@ -40,15 +40,15 @@ var spoiledMeat = _gc.Inventory.GetByName($"Meat{FoodItemBase.SpoiledPostfix}");
 You'll get the **new instance** of requested food item with **Count**=count of spoiled pieces.\
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 #### If fresh item using requested
-Item from a fresh group is taken, and fresh group items count inside this inventory item decremented.\
-For example, if we have Meat with 3 fresh items and 4 spoiled items, we will end up with the Meat item with 2 fresh items and 4 spoiled.\
-If fresh items count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
-If fresh items count is `0`, then **InsufficientResources** will be returned, even if this item has something in his spoiled group.
+Piece from a fresh group is taken, and fresh group pieces count inside this inventory item decremented.\
+For example, if we have Meat with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 2 fresh pieces and 4 spoiled.\
+If fresh pieces count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
+If fresh pieces count is `0`, then **InsufficientResources** will be returned, even if this item has something in his spoiled group.
 
 #### If spoiled item using requested
-Item from a spoiled group is taken, and spoiled group items count inside this inventory item decremented.\
-For example, if we have Meat with 3 fresh items and 4 spoiled items, we will end up with the Meat item with 3 fresh items and 3 spoiled.\
-If spoiled items count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
-If spoiled items count is `0`, then **InsufficientResources** will be returned, even if this item has something in his fresh group.
+Piece from a spoiled group is taken, and spoiled group pieces count inside this inventory item decremented.\
+For example, if we have Meat with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 3 fresh pieces and 3 spoiled.\
+If spoiled pieces count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
+If spoiled pieces count is `0`, then **InsufficientResources** will be returned, even if this item has something in his fresh group.
 
 If **TryUse** call with **FoodlItem** resulted in both spoiled and fresh groups to become `0`, **TryUse** will remove this item from the inventory.
