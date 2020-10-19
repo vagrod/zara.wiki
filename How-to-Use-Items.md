@@ -34,6 +34,7 @@ To boil (which also disinfects) the water inside, call **Boil**
 ``` csharp
 flaskWithWater.Boil(WorldTime.Value);
 ```
+You can always access last filling up, disinfecting and boiling times with **LastFillTime**, **LastDisinfectTime** and **LastBoilTime** properties.\
 **TryUse** will return **InsufficientResources** if **DosesLeft** is `0`.\
 When **TryUse** returns **UsedSingle**, then **Count** has not changed, but **DosesLeft** is now decremented.\
 When **TryUse** returns **UsedAll**, then **Count** has not changed, item remains in the inventory, but **DosesLeft** is now `0`.
