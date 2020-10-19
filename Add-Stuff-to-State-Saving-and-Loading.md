@@ -4,13 +4,13 @@ How the state managing engine works, [see here](https://github.com/vagrod/zara/w
 If you are adding new inventory items and those are descendants of any of existing inventory items base classes without any alterations, then you do not need to do anything extra. They will be saved and loaded automatically correctly.
 
 ### If you are adding a new disease
-If you are adding a new disease (descendant of **DiseaseDefinitionBase**), then you need to write a code to save and load treatment progress.
+If you are adding a new disease (descendant of **DiseaseDefinitionBase**), then you need to write code to save and load treatment progress.
 1. Override the **IStateSnippet GetState** and **void RestoreState** methods
 2. In **GetState** save the treatment nodes to the collections according to their types
 3. In **RestoreState** load those settings from those collections and call **RestoreState** method on every treatment object
 
 ### If you are adding a new injury
-If you are adding a new injury (descendant of **InjuryBase**), then you need to write a code to save and load treatment progress.
+If you are adding a new injury (descendant of **InjuryBase**), then you need to write code to save and load treatment progress.
 1. Override the **IStateSnippet GetState** and **void RestoreState** methods
 2. In **GetState** save the treatment nodes to the **ToolsOnlyTreatments** collection
 3. In **RestoreState** load those settings from the **ToolsOnlyTreatments** collection and call **RestoreState** method on every treatment object
