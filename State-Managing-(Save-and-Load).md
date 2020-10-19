@@ -85,6 +85,6 @@ public class InventoryHealthEffectsSnippet : SnippetBase
 }
 ```
 
-Using this approach, we can save any complex class into the contract that contains simple fields and child contracts inside, and so on, and so on. You can imagine this like a tree that goes from couple of objects on top and bursting into branches as it goes deeper.
+Using this approach, we can save any complex class into the contract that contains simple fields and child contracts inside. You can imagine this like a tree that goes from couple of objects on top and bursting into branches as it goes deeper.
 
 Contracts layer allows to set up and change how the overall state is being serialized, without altering the save-load logic at all. Saving logic that lives inside every **IAcceptsStateChange**-based class is totally separated from the serialization and deserialization logic.
