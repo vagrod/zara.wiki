@@ -26,6 +26,15 @@ When **TryUse** returns **UsedSingle**, then **Count** has not changed, but **Do
 When **TryUse** returns **UsedAll**, then **Count** has not changed, item remains in the inventory, but **DosesLeft** is now `0`.
 
 ### How FoodlItem items are are treated
+Any item that derives from **FoodItemBase** is expected to be Count of `1`, because it is a container for the fresh and spoiled pieces.\
+To get fresh food item of a particular type from the inventory, call
+``` csharp
+var freshMeat = _gc.Inventory.GetByName("Meat");
+```
+To get spoiled food item, call
+``` csharp
+var spoiledMeat = _gc.Inventory.GetByName($"Meat${FoodItemBase.SpoiledPostfix}");
+```
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 #### If fresh item using requested
 Item from a fresh group is taken, and fresh group items count inside this inventory item decremented.\
