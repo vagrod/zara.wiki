@@ -15,7 +15,8 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... Spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... Use Crafting](https://github.com/vagrod/zara/wiki/How-to-Combine-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... Use Inventory Items](https://github.com/vagrod/zara/wiki/How-to-Use-Items)\
-&nbsp;&nbsp;&nbsp;&nbsp;[... Dress and Undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)
+&nbsp;&nbsp;&nbsp;&nbsp;[... Dress and Undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)\
+&nbsp;&nbsp;&nbsp;&nbsp;[... Put Bandages and Other Appliances](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff)
 
 More In-Depth...\
 [How Health Engine Works](https://github.com/vagrod/zara/wiki/Health-Controller)\
