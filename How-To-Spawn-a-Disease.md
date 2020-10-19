@@ -7,7 +7,7 @@ To spawn any disease, you need to call
 var disease = new ZaraEngine.Diseases.Flu(); // any disease that is a descendant of the DiseaseDefinitionBase
 var timeWhenBecomeActive = _gc.WorldTime.Value;
 
-_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
+_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(_gc, disease, timeWhenBecomeActive));
 ```
 
 If disease requires a bodypart to be present, you need to create [ActiveInjury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an_Injury) as well and link them:
