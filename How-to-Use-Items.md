@@ -28,7 +28,7 @@ When **TryUse** returns **UsedAll**, then **Count** has not changed, item remain
 ### How FoodlItem items are are treated
 Any item that derives from **FoodItemBase** is expected to be Count of `1`, because it is a container for the fresh and spoiled pieces.\
 To put new fresh meat piece into the item, call
-``csharp
+``` csharp
 var countOfPieces = 3;
 
 foodItem.AddGatheringInfo(_gc.WorldTime.Value, countOfPieces);
