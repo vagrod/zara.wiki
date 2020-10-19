@@ -15,6 +15,7 @@ Here are the links to the most common answers to the most common questions about
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)
 
 How To...?\
+&nbsp;&nbsp;&nbsp;&nbsp;[... sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... read health status](https://github.com/vagrod/zara/wiki/How-To-Read-Vitals)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)\
@@ -23,13 +24,13 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... dress and undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... put Bandages and make Injections](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff)
 
-More In-Depth...\
-[How Health Engine works](https://github.com/vagrod/zara/wiki/Health-Controller)\
-&nbsp;&nbsp;&nbsp;&nbsp;[How Diseases work](https://github.com/vagrod/zara/wiki/Diseases)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Appliances and Injections](https://github.com/vagrod/zara/wiki/Appliances-(injections)-Treatment)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Consumables and Pills](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment)\
-&nbsp;&nbsp;&nbsp;&nbsp;[What are Disease Monitors and how they work](https://github.com/vagrod/zara/wiki/Disease-Monitors)\
-&nbsp;&nbsp;&nbsp;&nbsp;[How Injuries work](https://github.com/vagrod/zara/wiki/Injuries)\
-&nbsp;&nbsp;&nbsp;&nbsp;[What are Medical Agents and how they work](https://github.com/vagrod/zara/wiki/Medical-Agents)\
+More In-Depth:\
+&nbsp;&nbsp;&nbsp;&nbsp;[How Health Engine works](https://github.com/vagrod/zara/wiki/Health-Controller)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Diseases work](https://github.com/vagrod/zara/wiki/Diseases)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Appliances and Injections](https://github.com/vagrod/zara/wiki/Appliances-(injections)-Treatment)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Consumables and Pills](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[What are Disease Monitors and how they work](https://github.com/vagrod/zara/wiki/Disease-Monitors)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Injuries work](https://github.com/vagrod/zara/wiki/Injuries)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[What are Medical Agents and how they work](https://github.com/vagrod/zara/wiki/Medical-Agents)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Health Side Effects](https://github.com/vagrod/zara/wiki/Health-Side-Effects)\
 [How State Management works](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
