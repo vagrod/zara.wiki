@@ -22,4 +22,6 @@ if (isUsed)
 ...
 ```
 Done. You can access all active appliances with **_gc.Body.Appliances** collection.\
-To remove appliance, simply remove the item from the **_gc.Body.Appliances** collection.\
+To remove appliance, simply remove the item from the **_gc.Body.Appliances** collection.
+
+If appliance was an injection (**InventoryMedicalItemBase.MedicineKind** = **Appliance**), then nothing will appear in **_gc.Body.Appliances**, but [medical agents](https://github.com/vagrod/zara/wiki/Medical-Agents) will be affected.
