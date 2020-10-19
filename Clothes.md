@@ -6,6 +6,8 @@ Clothes inventory items are derived from the **ClothesItemBase** and have the fo
 - **ColdResistance** -- describes cold resistance of this item, in percents
 - **CanBeTool** -- describes whether the item can be also a tool
 
+How to put clothes on and off see [here](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)
+
 ### What are Clothes Groups?
 These are sets of particular clothing that is treated as an completed set. For example, if you wear **everything** made from fur, you get the Fur Clothing set -- in other words, Clothes Groups are grouping particular clothes together to give player additional bonuses: additional cold- and water resistance.\
 These are described in a **ZaraEngine.Inventory.ClothesGroups** class, like this:
