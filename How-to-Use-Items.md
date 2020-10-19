@@ -8,7 +8,7 @@ You need to call the Inventory Controller:
 var usageResult = _gc.Inventory.TryUse(item, checkOnly: false);
 ```
 
-`usageResult` contains **ItemUseResult** instance. You can check what happened with this item: **Result** (**ItemUseResult.UsageResult** enum) property.\
+`usageResult` contains **ItemUseResult** instance. You can check what happened with this item: **Result** (**ItemUseResult.UsageResult** enum) property.
 - If **Result** is **UsedSingle**, then **Count** property of the item was decremented. _See how WaterVesselItem and FoodItem are being used_
 - If **Result** is **UsedAll**, then item was removed from the inventory. _See how WaterVesselItem and FoodItem are being used_
 - If **Result** is **InsufficientResources**, then nothing is happened because, for example, water flask is empty.
