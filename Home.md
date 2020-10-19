@@ -5,7 +5,8 @@ The name of the engine is a reference to the planet Zarathustra where all the ev
 Here are the links to the most common answers to the most common questions about using the engine:
 
 
-[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
+[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
+[How to save and load engine state?](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
 
 [How to work with Inventory and use Crafting](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
