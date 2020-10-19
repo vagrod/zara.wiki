@@ -5,8 +5,7 @@ The name of the engine is a reference to the planet Zarathustra where all the ev
 Here are the links to the most common answers to the most common questions about using the engine:
 
 
-[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
-[How to save and load engine state?](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
+[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
 
 [How to work with Inventory and set up Crafting recipes](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
@@ -22,7 +21,8 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Crafting](https://github.com/vagrod/zara/wiki/How-to-Combine-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Inventory Items (eat, drink, take pills, etc.)](https://github.com/vagrod/zara/wiki/How-to-Use-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... dress and undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)\
-&nbsp;&nbsp;&nbsp;&nbsp;[... put Bandages and make Injections](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff)
+&nbsp;&nbsp;&nbsp;&nbsp;[... put Bandages and make Injections](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff)\
+&nbsp;&nbsp;&nbsp;&nbsp;[... save and load engine state?](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
 
 More In-Depth:\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Health Engine works](https://github.com/vagrod/zara/wiki/Health-Controller)\
