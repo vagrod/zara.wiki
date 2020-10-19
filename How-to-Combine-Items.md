@@ -39,6 +39,6 @@ Now we can check if crafting was successful:
 if(craftResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
 ...
 ```
-**Important!** TryCombine (if succeed and if `checkOnly` set to **false**) will add resulted item in your inventory automatically. You **do not need** to call **AddItem**.
+**Important!** TryCombine (if succeed and if `checkOnly` set to **false**) will add resulted item into your inventory automatically. You **do not need** to call **AddItem**.
 
 The resulted item can be accessed via the **ResultedItem** property.
