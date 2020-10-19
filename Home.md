@@ -14,6 +14,7 @@ Here are the links to the most common answers to the most common questions about
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)
 
 How To...?\
+&nbsp;&nbsp;&nbsp;&nbsp;[... read health status](https://github.com/vagrod/zara/wiki/How-To-Read-Vitals)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Crafting](https://github.com/vagrod/zara/wiki/How-to-Combine-Items)\
