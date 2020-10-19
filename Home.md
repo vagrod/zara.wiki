@@ -32,4 +32,4 @@ More In-Depth...\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Injuries work](https://github.com/vagrod/zara/wiki/Injuries)\
 &nbsp;&nbsp;&nbsp;&nbsp;[What are Medical Agents and how they work](https://github.com/vagrod/zara/wiki/Medical-Agents)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Health Side Effects](https://github.com/vagrod/zara/wiki/Health-Side-Effects)\
-[How State Managing works](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
+[How State Management works](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
