@@ -30,4 +30,4 @@ Groups = new List<ClothesGroup>(new[]
 Members of a group are not actual inventory items, but **string**s, their **Name**s.
 
 ### How Water and Cold Resistances are being calculated?
-These resistances are calculated in a **WetnessController** class as a sum of WaterResistance/ColdResistance of all clothing, plus bonus from the **ZaraEngine.Inventory.ClothesGroup** if any.
+These resistances are calculated in a **WetnessController** and **BodyStatusController** as a sum of WaterResistance/ColdResistance of all clothing, plus bonus from the **ZaraEngine.Inventory.ClothesGroup** if any.
