@@ -18,3 +18,8 @@ private void MethodToRestoreWorldTime(DateTime savedWorldTime){
 }
 ```
 **RestoreState** method requires you to restore the world time in order to work correctly. The world time that **RestoreState** gives you must be passed to the **IGameController** object to update the **WorldTime** property.
+
+***
+**Important**: if you are restoring Zara state asyncronously, be sure **not** to call `.Check()` methods on `_gc.Health` and `_gc.Body` during the **RestoreState** method execution
+It is **not recommended** to save or load during the **sleep**
+***
