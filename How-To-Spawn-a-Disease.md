@@ -1,0 +1,20 @@
+_All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)_
+
+More about diseases [here](https://github.com/vagrod/zara/wiki/Diseases)
+
+To spawn any disease, you need to call
+```csharp
+var disease = new ZaraEngine.Diseases.Flu(); // any disease that is a descendant of DiseaseDefinitionBase
+var timeWhenBecomeActive = _gc.WorldTime.Value;
+
+_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
+```
+
+If disease requires a bodypart to be present, you need to create [ActiveInjury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an_Injury) as well and link them:
+``` csharp
+var disease = new ZaraEngine.Diseases.VenomPoisoning();
+var timeWhenBecomeActive = _gc.WorldTime.Value;
+var injuryThatCausedDesease = new ZaraEngine.Injuries.ActiveInjury(_gc, typeof(ZaraEngine.Injuries.LightCut), BodyParts.LeftForearm, timeWhenBecomeActive);
+
+_gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
+```
