@@ -39,13 +39,13 @@ var spoiledMeat = _gc.Inventory.GetByName($"Meat{FoodItemBase.SpoiledPostfix}");
 ```
 You'll get the **new instance** of requested food item with **Count**=count of spoiled pieces.\
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
-#### If fresh item using requested
+#### If you TryUse fresh item
 Piece from a fresh group is taken, and fresh group pieces count inside this inventory item decremented.\
 For example, if we have Meat with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 2 fresh pieces and 4 spoiled.\
 If fresh pieces count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
 If fresh pieces count is `0`, then **InsufficientResources** will be returned, even if this item has something in his spoiled group.
 
-#### If spoiled item using requested
+#### If you TryUse spoiled item
 Piece from a spoiled group is taken, and spoiled group pieces count inside this inventory item decremented.\
 For example, if we have Meat with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 3 fresh pieces and 3 spoiled.\
 If spoiled pieces count became `0`, **UsedAll** will be returned. Otherwise **UsedSingle** will be returned.\
