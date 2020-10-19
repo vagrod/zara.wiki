@@ -4,7 +4,7 @@ More about diseases [here](https://github.com/vagrod/zara/wiki/Diseases)
 
 To spawn any disease, you need to call
 ```csharp
-var disease = new ZaraEngine.Diseases.Flu(); // any disease that is a descendant of DiseaseDefinitionBase
+var disease = new ZaraEngine.Diseases.Flu(); // any disease that is a descendant of the DiseaseDefinitionBase
 var timeWhenBecomeActive = _gc.WorldTime.Value;
 
 _gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
@@ -17,4 +17,7 @@ var timeWhenBecomeActive = _gc.WorldTime.Value;
 var injuryThatCausedDesease = new ZaraEngine.Injuries.ActiveInjury(_gc, typeof(ZaraEngine.Injuries.LightCut), BodyParts.LeftForearm, timeWhenBecomeActive);
 
 _gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(this, disease, timeWhenBecomeActive));
+
+// Don't forget to add this injury to your health state as well
+_gc.Hhealth.Status.ActiveInjuries.Add(injuryThatCausedDesease);
 ```
