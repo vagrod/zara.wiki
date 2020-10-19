@@ -56,11 +56,11 @@ What is going on here?
 
 `IGameController` provides Zara with information about current in-game time, player status and weather description, and also about couple of other interesting objects:
 
-`BodyStatusController` - this object contains information about clothes character is wearing, and body appliances like bandages and splints.
+`BodyStatusController` - this object contains information about [clothes](https://github.com/vagrod/zara/wiki/Clothes) character is wearing, and [body appliances](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff) like bandages and splints.
 
-`InventoryController`  - this object gives full access to character's inventory. More on it (here)
+`InventoryController`  - this object gives full access to character's [inventory](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 
-`HealthController`     - health engine. Contains information about current health status
+`HealthController`     - [health engine](https://github.com/vagrod/zara/wiki/Health-Controller). Contains information about current health status
 
 `TimesOfDay`           - current time of day: is it morning, night, evening or day
 
