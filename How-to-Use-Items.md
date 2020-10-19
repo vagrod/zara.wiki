@@ -19,13 +19,13 @@ If **checkOnly** is **true**, then **TryUse** will not do anything with items, a
 ### How items marked with IInventoryInfiniteItem are treated
 These items (for example, needle and thread) are not affected by **TryUse**, and always will return **UsedSingle**.
 
-### How WaterVesselItem items are are treated
+### How WaterVesselItem items are treated
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
 **TryUse** will return **InsufficientResources** if **DosesLeft** is `0`.\
 When **TryUse** returns **UsedSingle**, then **Count** has not changed, but **DosesLeft** is now decremented.\
 When **TryUse** returns **UsedAll**, then **Count** has not changed, item remains in the inventory, but **DosesLeft** is now `0`.
 
-### How FoodlItem items are are treated
+### How FoodlItem items are treated
 Any item that derives from **FoodItemBase** is expected to be Count of `1`, because it is a container for the fresh and spoiled pieces.\
 To put new fresh meat piece into the item, call
 ``` csharp
