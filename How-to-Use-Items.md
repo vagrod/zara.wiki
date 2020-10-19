@@ -21,6 +21,19 @@ These items (for example, needle and thread) are not affected by **TryUse**, and
 
 ### How WaterVesselItem items are treated
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
+To fill your water vessel with water, call
+``` csharp
+flaskWithWater.FillUp(WorldTime.Value);
+```
+Every **FillUp** call causes the whole thing to become not safe (**IsSafe**=**false**)\
+To disinfect the water inside, call **Disinfect**
+``` csharp
+flaskWithWater.Disinfect(WorldTime.Value);
+```
+To boil (which also disinfects) the water inside, call **Disinfect**
+``` csharp
+flaskWithWater.Boil(WorldTime.Value);
+```
 **TryUse** will return **InsufficientResources** if **DosesLeft** is `0`.\
 When **TryUse** returns **UsedSingle**, then **Count** has not changed, but **DosesLeft** is now decremented.\
 When **TryUse** returns **UsedAll**, then **Count** has not changed, item remains in the inventory, but **DosesLeft** is now `0`.
