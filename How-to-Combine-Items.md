@@ -1,6 +1,6 @@
 _All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)_
 
-More about crafiing and inventory engine [here](https://github.com/vagrod/zara/wiki/Inventory-Controller)
+More about crafting and inventory engine [here](https://github.com/vagrod/zara/wiki/Inventory-Controller)
 
 Let's say you have three inventory items --  three instances of **InventoryItemBase** of some sort (selected in your game UI for example), and you want to try craft them.
 
@@ -31,7 +31,7 @@ After that let user select combination that he is allowed to produce.
 3. Craft the thing
 With `combinationId` selected by user in hand, we can do actual crafting:
 ``` csharp
-var craftResult = _gc.Iinventory.TryCombine(combinationId, checkOnly: false);
+var craftResult = _gc.Inventory.TryCombine(combinationId, checkOnly: false);
 ```
 `craftResult` contains same **Result** property as we saw in `availabilityResult`.\
 Now we can check if crafting was successful:
