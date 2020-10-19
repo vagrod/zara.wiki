@@ -4,7 +4,7 @@ Warmth level describes, how warm our character feels. This score depends on:
 - Air Temperature
 - Wind Speed
 - Player's Wetness Level
-- Cold Resistance of your clothes
+- Cold Resistance of character [clothes](https://github.com/vagrod/zara/wiki/Clothes)
 
 This score for the most cosy warm feel is ranged between -5 and +5.\
 Higher means warmer\hotter, lower means colder.
