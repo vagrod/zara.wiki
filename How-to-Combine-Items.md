@@ -41,4 +41,5 @@ if(craftResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
 ```
 **Important!** `TryCombine` (if succeed and if `checkOnly` set to **false**) will add resulted item into your inventory automatically. You **do not need** to call **AddItem**.
 
-The resulted item can be accessed via the **ResultedItem** property.
+The resulted item can be accessed via the **ResultedItem** property. **ResultedItem** can be null if combination is resulted in a special action and did not produce anything new (ore on this [here]([here](https://github.com/vagrod/zara/wiki/Inventory-Controller))).\
+To check, what resources and how many of them were wasted on this crafting action, you can refer to **ResourcesWasteInfo** property of the `craftResult`.
