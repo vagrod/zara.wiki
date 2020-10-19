@@ -1,3 +1,5 @@
+_All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)_
+
 Warmth level describes, how warm our character feels. This score depends on:
 - Air Temperature
 - Wind Speed
@@ -15,3 +17,5 @@ This chart shows how clothes cold protection affects warmth score (cold protecti
 
 All these parameters are calculated and combined to give the final warmth score.\
 This score is used, for example, in [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) to decide whether is player cold enough to get flu.
+
+If you want to access warmth score frequently, it is recommended to use the cached value: **_gc.Body.WarmthLevelCached** instead of calling **_gc.Body.GetWarmthLevel()** method.
