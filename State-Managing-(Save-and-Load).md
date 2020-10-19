@@ -34,8 +34,56 @@ public void RestoreState(IStateSnippet savedState)
 #endregion 
 ```
 
+Some snippets does not have any properties, but have a number of child states, some have properties, but does not have and child states, and some have both.
 Snippets is the layer that "talks" to the **IAcceptsStateChange**-based class itself. But what is being saved to a final state object are **contracts**. These are very simple entities that contain only basic data types (ints, floats, strings, arrays) and other contracts. Snipper has **FromContract** and **ToContract** methods that put their properties into the contract at the same time simplifying them. Every subobject state from the **ChildStates** collection is also must be put into the contract object as a separate property (field). **FromContract** does everything **ToContract** does -- but is reverse.\
 Contracts operate with simpliest types and arrays, and snippets -- with more friendly types and Lists.
+Snippet example (it has data properties as well as one subobject):
+``` csharp
+public class InventoryHealthEffectsSnippet : SnippetBase
+{
+
+    public InventoryHealthEffectsSnippet() : base() { }
+    public InventoryHealthEffectsSnippet(object contract) : base(contract) { }
+
+    #region Data Fields
+
+    public float PlayerWalkSpeedBonus { get; set; }
+    public float PlayerRunSpeedBonus { get; set; }
+    public float PlayerCrouchSpeedBonus { get; set; }
+    public bool IsFreezed { get; set; }
+
+    #endregion 
+
+    public override object ToContract()
+    {
+        var c = new InventoryHealthEffectsContract
+        {
+          PlayerWalkSpeedBonus = this.PlayerWalkSpeedBonus,
+          PlayerRunSpeedBonus = this.PlayerRunSpeedBonus,  
+          PlayerCrouchSpeedBonus = this.PlayerCrouchSpeedBonus,
+          IsFreezed = this.IsFreezed
+        };
+
+        c.FreezedByInventoryOverloadEvent = (FixedEventContract)ChildStates["FreezedByInventoryOverloadEvent"].ToContract();
+
+        return c;
+    }
+
+    public override void FromContract(object o)
+    {
+        var c = (InventoryHealthEffectsContract)o;
+
+        PlayerWalkSpeedBonus = c.PlayerWalkSpeedBonus;
+        PlayerRunSpeedBonus = c.PlayerRunSpeedBonus;
+        PlayerCrouchSpeedBonus = c.PlayerCrouchSpeedBonus;
+        IsFreezed = c.IsFreezed;
+
+        ChildStates.Clear();
+
+        ChildStates.Add("FreezedByInventoryOverloadEvent", new FixedEventSnippet(c.FreezedByInventoryOverloadEvent));
+    }
+}
+```
 
 Using this approach, we can save any complex class into the contract that contains simple fields and child contracts inside, and so on, and so on. You can imagine this like a tree that goes from couple of objects on top and bursting into branches as it goes deeper.
 
