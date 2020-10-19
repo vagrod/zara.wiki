@@ -1,0 +1,24 @@
+_All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)_
+
+More about crafting and inventory engine [here](https://github.com/vagrod/zara/wiki/Inventory-Controller)
+
+Bandages, splints and all other similar stuff is a part of **Appliances**. **Appliance** can be a syringe with something for example, but here we're talking about appliances that you can wear. Most of the times we're talking medical stuff.
+
+Let's take the bandage example.\
+To put a bandage onto your character, you need to decide where to put it. For this you have the **ZaraEngine.Injuries.BodyParts** enum.
+1. You need to use the item correctly
+``` csharp
+var usageResult = _gc.Inventory.TryUse(bandage, checkOnly: false);
+var bodyPart = BodyParts.LeftBrush;
+```
+2. You need to check if everything is OK and notify the health engine that appliance is taken
+``` csharp
+var isUsed = usageResult.Result == ZaraEngine.Inventory.ItemUseResult.UsageResult.UsedAll || usageResult.Result == ZaraEngine.Inventory.ItemUseResult.UsageResult.UsedSingle;
+
+if (isUsed)
+{
+    _gc.Health.OnApplianceTaken(bandage, bodyPart);
+}
+...
+```
+Done. You can access all active appliances with **_gc.Body.Appliances** collection
