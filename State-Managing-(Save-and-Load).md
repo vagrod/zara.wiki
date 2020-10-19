@@ -35,7 +35,7 @@ public void RestoreState(IStateSnippet savedState)
 ```
 
 Some snippets does not have any properties, but have a number of child states, some have properties, but does not have and child states, and some have both.
-Snippets is the layer that "talks" to the **IAcceptsStateChange**-based class itself. But what is being saved to a final state object are **contracts**. These are very simple entities that contain only basic data types (ints, floats, strings, arrays) and other contracts. Snipper has **FromContract** and **ToContract** methods that put their properties into the contract at the same time simplifying them. Every subobject state from the **ChildStates** collection is also must be put into the contract object as a separate property (field). **FromContract** does everything **ToContract** does -- but is reverse.\
+Snippets is the layer that "talks" to the **IAcceptsStateChange**-based class itself. But what is being saved to a final state object are **contracts**. These are very simple entities that contain only basic data types (ints, floats, strings, arrays) and other contracts. Snippet has **FromContract** and **ToContract** methods that put their properties into the contract at the same time simplifying them. Every subobject state from the **ChildStates** collection is also must be put into the contract object as a separate property (field). **FromContract** does everything **ToContract** does -- but is reverse.\
 Contracts operate with simpliest types and arrays, and snippets -- with more friendly types and Lists.
 Snippet example (it has data properties as well as one subobject):
 ``` csharp
