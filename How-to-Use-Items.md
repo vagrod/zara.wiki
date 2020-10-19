@@ -33,7 +33,7 @@ var freshMeat = _gc.Inventory.GetByName("Meat");
 ```
 To get spoiled food item, call
 ``` csharp
-var spoiledMeat = _gc.Inventory.GetByName($"Meat${FoodItemBase.SpoiledPostfix}");
+var spoiledMeat = _gc.Inventory.GetByName($"Meat{FoodItemBase.SpoiledPostfix}");
 ```
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 #### If fresh item using requested
