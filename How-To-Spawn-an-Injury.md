@@ -7,6 +7,6 @@ To spawn any injury, you need to call
 var timeWhenBecomeActive = _gc.WorldTime.Value;
 var bodyPart = BodyParts.LeftForearm;
 
-// Any injury that is descendant of the InjuryBase class
+// Any injury that is a descendant of the InjuryBase class
 _gc.Health.Status.ActiveInjuries.Add(new ZaraEngine.Injuries.ActiveInjury(_gc, typeof(ZaraEngine.Injuries.LightCut), bodyPart, timeWhenBecomeActive));
 ```
