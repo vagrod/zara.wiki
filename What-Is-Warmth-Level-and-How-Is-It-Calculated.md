@@ -13,5 +13,5 @@ Here is a chart that shows how wind coldness score delta is calculated (wind spe
 This chart shows how clothes cold protection affects warmth score (cold protection on X, air temperature on Y). The green zone is this -5..+5 sweetspot:
 ![Warmth Chart](http://imw.su/WarmthChart_Protection.png)
 
-All this parameters are calculated and combined to give the final warmth score.\
+All these parameters are calculated and combined to give the final warmth score.\
 This score is used, for example, in [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) to decide whether is player cold enough to get flu.
