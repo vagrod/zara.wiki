@@ -10,6 +10,10 @@ Here are the links to the most common answers to the most common questions about
 [How To Work With Inventory and Use Crafting](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 [Clothes and Clothes Groups - What are they?](https://github.com/vagrod/zara/wiki/Clothes)
 
+How To...?
+&nbsp;&nbsp;&nbsp;&nbsp;[... Spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)
+&nbsp;&nbsp;&nbsp;&nbsp;[... Spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)
+
 [How Health Engine Works](https://github.com/vagrod/zara/wiki/Health-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Diseases Work](https://github.com/vagrod/zara/wiki/Diseases)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment With Appliances and Injections](https://github.com/vagrod/zara/wiki/Appliances-(injections)-Treatment)\
