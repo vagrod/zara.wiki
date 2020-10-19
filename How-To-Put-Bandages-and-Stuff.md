@@ -22,4 +22,4 @@ if (isUsed)
 ...
 ```
 Done. You can access all active appliances with **_gc.Body.Appliances** collection.\
-To remove appliance, simply remove an item from the **_gc.Body.Appliances** collection.\
+To remove appliance, simply remove the item from the **_gc.Body.Appliances** collection.\
