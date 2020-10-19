@@ -10,7 +10,7 @@ If you are adding a new disease (descendant of **DiseaseDefinitionBase**), then 
 3. In **RestoreState** load those settings from those collections and call **RestoreState** method on every treatment object
 
 ### If you are adding a new injury
-If you are adding a new disease (descendant of **InjuryBase**), then you need to write a code to save and load treatment progress.
+If you are adding a new injury (descendant of **InjuryBase**), then you need to write a code to save and load treatment progress.
 1. Override the **IStateSnippet GetState** and **void RestoreState** methods
 2. In **GetState** save the treatment nodes to the **ToolsOnlyTreatments** collection
 3. In **RestoreState** load those settings from the **ToolsOnlyTreatments** collection and call **RestoreState** method on every treatment object
