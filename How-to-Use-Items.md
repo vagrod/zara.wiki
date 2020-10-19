@@ -30,7 +30,7 @@ To disinfect the water inside, call **Disinfect**
 ``` csharp
 flaskWithWater.Disinfect(WorldTime.Value);
 ```
-To boil (which also disinfects) the water inside, call **Disinfect**
+To boil (which also disinfects) the water inside, call **Boil**
 ``` csharp
 flaskWithWater.Boil(WorldTime.Value);
 ```
