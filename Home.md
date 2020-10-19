@@ -8,7 +8,7 @@ Here are the links to the most common answers to the most common questions about
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
 
 [How to work with Inventory and use Crafting](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
-[Clothes and clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
+[Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
 [What is Warmth Level and how is it calculated?](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated)\
 [Will my custom Disease/Injury/Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)
