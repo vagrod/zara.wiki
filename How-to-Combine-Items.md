@@ -19,7 +19,7 @@ var combinatoryResult = ZaraEngine.Inventory.InventoryItemsCombinatoryFactory.In
 2. We must check, which combinations our character can in fact craft. You can loop through them and check, which ones are available for crafting right now for example
 ``` csharp
 ...
-var availabilityResult = _gc.Iinventory.CheckCombinationForResourcesAvailability(combinationId);
+var availabilityResult = _gc.Inventory.CheckCombinationForResourcesAvailability(combinationId);
 ...
 ```
 The **Result** property of `availabilityResult` contains what we need: a value from the **InventoryCombinatoryResult.CombinatoryResult** enum. We can check it:
