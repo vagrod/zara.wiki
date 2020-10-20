@@ -60,8 +60,9 @@ This class contains the following sub-controllers:
 
 ### Other submodules are triggering these game events:
 
-**Environmental deaths:**
-
+**Other Deaths:**
+- Hypothermia death
+- Hyperthermia death
 - Drowning death (when oxygen ends)
 - Drowning event (when stamina ends)
 
