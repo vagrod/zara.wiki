@@ -10,7 +10,6 @@ Here are the links to the most common answers to the most common questions about
 
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
 
-[How to work with Inventory and set up Crafting recipes](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
 [What is Warmth Level and how is it calculated?](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated)\
 [Will my custom Disease/Injury/Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
@@ -28,6 +27,7 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... save and load engine state?](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
 
 More In-Depth:\
+&nbsp;&nbsp;&nbsp;&nbsp;[How Inventory Engine works](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Health Engine works](https://github.com/vagrod/zara/wiki/Health-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Diseases work](https://github.com/vagrod/zara/wiki/Diseases)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Appliances and Injections](https://github.com/vagrod/zara/wiki/Appliances-(injections)-Treatment)\
