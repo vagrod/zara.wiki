@@ -1,5 +1,6 @@
 In order to subscribe to Zara events, you need to implement `ZaraEngine.IZaraEventsListener` interface.
-It contains dozens of methods, and you can attach any custom logic to them.
+It contains dozens of methods, and you can attach any custom logic to them.\
+If you want Zara to be in control of player's movement speed, use **MovementSpeedChange**, **ApplyMovementSpeedDelta** and **ReportLimpingState** events as described [here](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement).
 
 After implementing the interface, you need to subscribe to the engine in order to receive events:
 
