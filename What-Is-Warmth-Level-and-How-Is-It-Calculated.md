@@ -16,6 +16,6 @@ This chart shows how clothes cold protection affects warmth score (cold protecti
 ![Warmth Chart](http://imw.su/WarmthChart_Protection.png)
 
 All these parameters are calculated and combined to give the final warmth score.\
-This score is used, for example, in [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) to decide whether is player cold enough to get flu.
+This score is used, for example, in [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) to decide whether is player cold enough to get flu. Some monitors (like hypothermia and hyperthermia monitors) are heavily relying on this parameter.
 
 If you want to access warmth score frequently, it is recommended to use the cached value: **_gc.Body.WarmthLevelCached** instead of calling **_gc.Body.GetWarmthLevel()** method.
