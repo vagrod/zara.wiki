@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="230px"><img src="http://imw.su/zaralogo_512.png" alt="Zara Logo" width = "230px" height = "230px" /></td>
-    <td>Welcome to Zara Wiki!<br />Here you will find all the information you need to implement this survival engine into your project!<br /><br />Zara Survival Engine was inspired by Robinson's Requiem survival game from the mid 90's. The name of the engine is a reference to the planet Zarathustra where all the events in Robinson's Requiem are taking place.</td>
+    <td>Welcome to Zara Wiki!<br />Here you will find all the information you need to include the functionality Zara provides into your project!<br /><br />Zara Survival Engine was inspired by Robinson's Requiem survival game from the mid 90's. The name of the engine is a reference to the planet Zarathustra where all the events in Robinson's Requiem are taking place.</td>
    </tr> 
   </tr>
 </table>
