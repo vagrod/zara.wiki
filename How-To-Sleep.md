@@ -20,6 +20,6 @@ private void ProgressTimeMethod(DateTime newTime){
 
 ```
 
-Time is progressing during the sleeping, and health checks are still made -- so character can die in a sleep from a disease or blood loss for example.
+Time is progressing during the sleeping, and health checks are still made -- so character can die in a sleep from a disease or blood loss for example. Some [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) are increasing chances of death when character is sleeping.
 
 **Sleep** method will return **false** if player is not tired or cannot sleep because of the disease or medical agent effects.
