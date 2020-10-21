@@ -6,4 +6,4 @@ All disease monitors derive from **DiseaseMonitorBase** abstract base class whic
 **OnConsumeItem** method is getting called every time player eats something (call comes from **InventoryController** **TryUse** method -- see [Inventory Engine](https://github.com/vagrod/zara/wiki/Inventory-Controller)). 
 
 Every disease monitor has access to a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller) instance via local protected **_gc** variable. Using **IGameController**, monitor can look at any game node to decide whether or not it should trigger particular disease.\
-To add a new disease monitor, describe it in a class that inherits **DiseaseMonitorBase**, override methods you need, then add its instance to **DiseaseMonitorsNode** class to a _**monitors** list in a class constructor.
+To add a new disease monitor, describe it in a class that inherits **DiseaseMonitorBase**, override methods you need, then add its instance to **DiseaseMonitorsNode** class to a _**monitors** list in a class constructor. Be sure co correctly [save and load](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load)) its state.
