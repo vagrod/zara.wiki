@@ -1,4 +1,4 @@
-`IWeatherDescription` interface provides Zara with information about player's surroundings. Three properties from the "outside" Zara is interested in: Temperature (degrees C), Wind Speed (0..1) and Rain Intensity (0..1). If your game does not have weather, leave those at 25C, 0, 0.
+`IWeatherDescription` interface provides Zara with information about player's surroundings. Three properties from the "outside" Zara is interested in: Temperature (degrees C), Wind Speed (meters per second) and Rain Intensity (0..1). If your game does not have weather, leave those at 25C, 0, 0.
 
 ``` csharp
 using ZaraEngine;
