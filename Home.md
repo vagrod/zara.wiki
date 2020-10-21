@@ -6,8 +6,6 @@
   </tr>
 </table>
 
-Here are the links to the most common answers to the most common questions about using the engine:
-
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
 
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
