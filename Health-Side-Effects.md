@@ -5,3 +5,5 @@ Side effects also can watch another player parameters (like fatigue, or whether 
 Every side effects-related classes have **Check** methods that are being called every **HealthController.HealthUpdateInterval** seconds, **OnApplianceTaken** or/and **OnConsumeItem** methods. These classes are being controlled from the **HealthController**.
 
 There is also **ConsumablesSideEffectsController** class where you can add side effects for any food that player eats. Write there any logic you want (for example, some kinds of berries can give him insomnia for five hours, or something like that).
+
+If you are adding or altering anything, be sure to [save and load](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load)) all the classes, properties and variables.
