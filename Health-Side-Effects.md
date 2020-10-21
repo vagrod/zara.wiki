@@ -1,6 +1,7 @@
-Health side effects from any consumable or appliance are getting activated via **MedicalAgentsSideEffectsController** and **ApplianceSideEffectsController** respectively. They are analyzing what player just consumed, and what appliances he took (like injection of atropine), and return their delta impact on player's vitals.
+Health side effects from any medical agent are getting activated via **MedicalAgentsSideEffectsController**. It is analyzing what agents are now active in the blood (and how much) and return their delta impact on player's vitals.
 
 Side effects also can watch another player parameters (like fatigue, or whether player is running) and affect any health parameters accordingly (like **FatigueHealthEffectsController**, **RunningHealthEffectsController** or **UnderwaterHealthEffectsController** do).
 
 Every side effects-related classes have **Check** methods that are being called every **HealthController.HealthUpdateInterval** seconds, **OnApplianceTaken** or/and **OnConsumeItem** methods. These classes are being controlled from the **HealthController**.
-There are also side effects for fatigue, running, inventory overload and underwater swimming that are working the same way.
+
+There is also **ConsumablesSideEffectsController** class where you can add side effects for any food that player eats. Write there any logic you want (for example, some kinds of berries can give him insomnia for five hours, or something like that).
