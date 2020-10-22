@@ -6,8 +6,8 @@ To save engine state and get the state contract object, call this method:
 ``` csharp
 _savedState = ZaraEngine.EngineState.GetState(_gc);
 ```
-This object is ready to be serialized. If you are using serializetion that require special attributes to be applied (like XML serialization), change contract objects to your liking in this folder: **/Zara/Essentials/StateManaging/Contracts**\
-As long as you do not remove or rename any of the existing fields, nothing will break. All contract data is presented by fields, but you can change them to properties for example if you need so.
+This object is ready to be serialized. If you are using serialization that require special attributes to be applied (like XML serialization), change contract objects to your liking in this folder: **/Zara/Essentials/StateManaging/Contracts**\
+As long as you do not remove or rename any of the existing fields, nothing will break. All contract data is presented by fields, but you can change them to properties for example if you need so, and add some attributes to them.
 
 To load (restore) engine state, call
 ``` csharp
