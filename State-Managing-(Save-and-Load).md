@@ -88,3 +88,6 @@ public class InventoryHealthEffectsSnippet : SnippetBase
 Using this approach, we can save any complex class into the contract that contains simple fields and child contracts inside. You can imagine this like a tree that goes from couple of objects on top and bursting into branches as it goes deeper.
 
 Contracts layer allows to set up and change how the overall state is being serialized, without altering the save-load logic at all. Saving logic that lives inside every **IAcceptsStateChange**-based class is totally separated from the serialization and deserialization logic.
+
+If you are using serialization that require special attributes to be applied (like XML serialization), change contract objects to your liking in this folder: /Zara/Essentials/StateManaging/Contracts
+As long as you do not remove or rename any of the existing fields, nothing will break. All contract data is presented by fields, but you can change them to properties for example if you need so, and add some attributes to them.
