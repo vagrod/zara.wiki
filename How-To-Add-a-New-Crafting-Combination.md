@@ -17,7 +17,6 @@ CombinatoryItemBuilder<_type_of_resulted_item_>.Is<_item_one_>(5).And<_item_two_
 ```
 
 Crafting recipe can result not in an item, but in action, like "water + lit torch = turn off the torch". Combinations with special actions are using this syntax:
-In any **And** or **Plus** method, you can specify count of items needed:
 ``` csharp
 CombinatoryItemBuilder<_item_type_on_which_the_action_is_executed_>.Is<_item_type_on_which_the_action_is_executed_>().Plus<_item_two_>().WithSpecialAction(_value_from_the_ItemsCombination.SpecialActions_enum_).AvailableWhen(items => _validation_function_that_checks_if_action_can_be_done_and_returns_bool_),
 ```
