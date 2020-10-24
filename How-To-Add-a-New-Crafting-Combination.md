@@ -20,5 +20,5 @@ Crafting recipe can result not in an item, but in action, like "water + lit torc
 ``` csharp
 CombinatoryItemBuilder<_item_type_on_which_the_action_is_executed_>.Is<_item_type_on_which_the_action_is_executed_>().Plus<_item_two_>().WithSpecialAction(_value_from_the_ItemsCombination.SpecialActions_enum_).AvailableWhen(items => _validation_function_that_checks_if_action_can_be_done_and_returns_bool_),
 ```
-Similarly, any combination with special action can contain any number of items involved.\
+Similarly, any combination with special action can contain any number of items involved, and you also can specify items count as well.\
 The action itself should be handled in the **InventorySpecialActionsProcessor** class, where in the **ProcessAction** method you add your logic when **combination.SpecialAction** is equals to one you specified in a combination above.
