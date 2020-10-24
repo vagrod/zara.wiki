@@ -14,11 +14,11 @@
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)
 
 How To...?\
-&nbsp;&nbsp;&nbsp;&nbsp;[... add a new Crafting Recipe](https://github.com/vagrod/zara/wiki/How-To-Add-a-New-Crafting-Combination)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... read health status](https://github.com/vagrod/zara/wiki/How-To-Read-Vitals)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn an Injury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an-Injury)\
+&nbsp;&nbsp;&nbsp;&nbsp;[... add a new Crafting Recipe](https://github.com/vagrod/zara/wiki/How-To-Add-a-New-Crafting-Combination)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Crafting](https://github.com/vagrod/zara/wiki/How-to-Combine-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Inventory Items (eat, drink, take pills, etc.)](https://github.com/vagrod/zara/wiki/How-to-Use-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... dress and undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)\
