@@ -11,7 +11,7 @@ If you want more than two items in a combination do the following:
 ``` csharp
 CombinatoryItemBuilder<_type_of_resulted_item_>.Is<_item_one_>().Plus<_item_two_>().Plus<_item_three_>()/*...Plus<>...Plus<>*/.And<_item_four_>()
 ```
-In any **And** or **Plus** method, you can specify count of items needed:
+In any **And**, **Is** or **Plus** method, you can specify count of items needed:
 ``` csharp
 CombinatoryItemBuilder<_type_of_resulted_item_>.Is<_item_one_>(5).And<_item_two_>(2)
 ```
