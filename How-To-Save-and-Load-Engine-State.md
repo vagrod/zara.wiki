@@ -2,7 +2,7 @@ _All `_gc` references in these examples are instances of a [IGameController](htt
 
 More about state management [here](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
 
-To save engine state and get the state contract object, call this method:
+To save engine state (including the entire inventory [[more on this](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)]) and get the state contract object, call this method:
 ``` csharp
 _savedState = ZaraEngine.EngineState.GetState(_gc);
 ```
