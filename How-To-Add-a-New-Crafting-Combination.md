@@ -3,7 +3,7 @@ _All `_gc` references in these examples are instances of a [IGameController](htt
 More about inventory engine [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 
 To add a new crafting combination (recipe), go to **InventoryItemsCombinatoryFactory** class, and in its constructor you'll see all the combinations currently created.\
-Using simple sfuent syntax, add a new one, like this:
+Using simple fluent syntax, add a new one, like this:
 ``` csharp
 CombinatoryItemBuilder<_type_of_resulted_item_>.Is<_item_one_>().And<_item_two_>()
 ```
