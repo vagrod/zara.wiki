@@ -13,7 +13,7 @@ Status.HasActiveOrScheduled<T>
 i.e.
 Status.HasActiveOrScheduled<Flu>
 ```
-To get active disease (will return **ActiveDisease** instance if found), call **GetActive** or to get disease that is active now or will be activated later, call **GetActiveOfScheduled** method.
+To get active disease (will return **ActiveDisease** instance if found), call **GetActive** or to get disease that is active now or will be activated later, call **GetActiveOrScheduled** method.
 
 All diseases are descendants from **DiseaseDefinitionBase** abstract class. All diseases are declared in **ZaraEngine.Diseases** namespace.
 
