@@ -41,7 +41,7 @@ When [TryUse](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9
 
 ### How FoodlItem items are treated
 Any item that derives from [FoodItemBase](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/FoodItemBase.cs) is expected to be [Count](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs#L10) of `1`, because it is a container for the fresh and spoiled pieces.\
-To put new fresh meat piece into the item, call
+To put new fresh piece of food into the item, call
 ``` csharp
 var countOfPieces = 3;
 
