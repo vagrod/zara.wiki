@@ -52,7 +52,7 @@ To get fresh food item of a particular type from the inventory, call
 ``` csharp
 var freshMeat = _gc.Inventory.GetByName("Meat");
 ```
-You'll get the **new instance** of requested food item with [Count](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs#L10)=count of fresh pieces.
+... where **meat** is the [Name](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs#L9) of your food item. You'll get the **new instance** of requested food item with [Count](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs#L10)=count of fresh pieces.
 
 To get spoiled food item, call
 ``` csharp
