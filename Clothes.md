@@ -1,16 +1,16 @@
 Every clothes item belongs to player's [inventory](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
-Clothes inventory items are derived from the **ClothesItemBase** and have the following additional properties:
-- **ClothesType** -- from **ClothesItemBase.ClothesTypes** enum
-- **Order** -- order of an clothes item on a body
-- **WaterResistance** -- describes water resistance of this item, in percents
-- **ColdResistance** -- describes cold resistance of this item, in percents
-- **CanBeTool** -- describes whether the item can be also a tool
+Clothes inventory items are derived from the [ClothesItemBase(https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs) and have the following additional properties:
+- [ClothesType](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L17) -- from [ClothesTypes](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L6) enum
+- [Order](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L22) -- order of an clothes item on a body
+- [WaterResistance](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L27) -- describes water resistance of this item, in percents
+- [ColdResistance](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L32) -- describes cold resistance of this item, in percents
+- [CanBeTool](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L37) -- describes whether the item can be also a tool
 
-How to put clothes on and off see [here](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)
+How to put clothes on and off see [here](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress).
 
 ### What are Clothes Groups?
 These are sets of particular clothing that is treated as an completed set. For example, if you wear **everything** made from fur, you get the Fur Clothing set -- in other words, Clothes Groups are grouping particular clothes together to give player additional bonuses: additional cold- and water resistance.\
-These are described in a **ZaraEngine.Inventory.ClothesGroups** class, like this:
+These are described in a [ZaraEngine.Inventory.ClothesGroups](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs) class, like this:
 ``` csharp
 Groups = new List<ClothesGroup>(new[]
 {
@@ -32,4 +32,4 @@ Groups = new List<ClothesGroup>(new[]
 Members of a group are not actual inventory items, but **string**s, their **Name**s.
 
 ### How Water and Cold Resistances are being calculated?
-These resistances are calculated in a **WetnessController** and **BodyStatusController** as a sum of WaterResistance/ColdResistance of all clothing, plus bonus from the **ZaraEngine.Inventory.ClothesGroup** if any.
+These resistances are calculated in a [WetnessController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Player/WetnessController.cs) and [BodyStatusController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Player/BodyStatusController.cs) as a sum of WaterResistance/ColdResistance of all clothing, plus bonus from the [ZaraEngine.Inventory.ClothesGroups](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs) if any.
