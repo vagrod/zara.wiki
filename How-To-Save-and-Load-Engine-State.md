@@ -21,5 +21,5 @@ private void MethodToRestoreWorldTime(DateTime savedWorldTime){
 
 ***
 **Important**: if you are restoring Zara state asyncronously, be sure **not** to call `.Check()` methods on `_gc.Health` and `_gc.Body` during the **RestoreState** method execution.\
-It is **not recommended** to save or load during the **sleep**
+It is **not recommended** to save or load during the [sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep).
 ***
