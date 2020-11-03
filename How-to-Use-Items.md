@@ -62,13 +62,13 @@ You'll get the **new instance** of requested food item with [Count](https://gith
 Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).
 #### If you [TryUse](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L429) fresh item
 Piece from a fresh group is taken, and fresh group pieces count inside this inventory item decremented.\
-For example, if we have Meat with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 2 fresh pieces and 4 spoiled.\
+For example, if we have [Meat](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) with 3 fresh pieces and 4 spoiled pieces, we will end up with the [Meat](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) item with 2 fresh pieces and 4 spoiled.\
 If fresh pieces count became `0`, [UsedAll](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L798) will be returned. Otherwise [UsedSingle](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L797) will be returned.\
 If fresh pieces count is `0`, then [InsufficientResources](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L799) will be returned, even if this item has something in his spoiled group.
 
 #### If you [TryUse](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L429) spoiled item
 Piece from a spoiled group is taken, and spoiled group pieces count inside this inventory item decremented.\
-For example, if we have [Meat](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) with 3 fresh pieces and 4 spoiled pieces, we will end up with the Meat item with 3 fresh pieces and 3 spoiled.\
+For example, if we have [Meat](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) with 3 fresh pieces and 4 spoiled pieces, we will end up with the [Meat](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) item with 3 fresh pieces and 3 spoiled.\
 If spoiled pieces count became `0`, [UsedAll](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L798) will be returned. Otherwise [UsedSingle](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L797) will be returned.\
 If spoiled pieces count is `0`, then [InsufficientResources](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L799) will be returned, even if this item has something in his fresh group.
 
