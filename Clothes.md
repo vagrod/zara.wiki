@@ -1,5 +1,5 @@
 Every clothes item belongs to player's [inventory](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
-Clothes inventory items are derived from the [ClothesItemBase(https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs) and have the following additional properties:
+Clothes inventory items are derived from the [ClothesItemBase](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs) and have the following additional properties:
 - [ClothesType](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L17) -- from [ClothesTypes](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L6) enum
 - [Order](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L22) -- order of an clothes item on a body
 - [WaterResistance](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L27) -- describes water resistance of this item, in percents
