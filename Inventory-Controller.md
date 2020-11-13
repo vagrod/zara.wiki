@@ -1,27 +1,30 @@
 ## InventoryController
-**InventoryController** describes all interaction with player's inventory. 
+[InventoryController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/InventoryController.cs) describes all interaction with player's inventory. 
 
 It contains the following public properties:
-- **Items** (list of all player inventory items)
-- **CurrentWeight** (current calculated inventory weight. Calculated on every Get)
+- [Items](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L140) (list of all player inventory items)
+- [CurrentWeight](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L16-L64) (current calculated inventory weight. Calculated on every Get)
   - For every food item we count weight as **[good food weight] + [spoiled food weight]**
   - For every water vessel item we count weight as **[water inside vessel weight] + [vessel weight itself]**
   - For everything else we count weight as **[weight per unit] * [units count]**
-- **RoughWeight** (cached **CurrentWeight**. It is updated only on every inventory change and is not as precise as **CurrentWeight**. Use this instead of **CurrentWeight** if you need to access weight frequently and do not need gram-to-gram precision)
+- [RoughWeight](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L14) (cached [CurrentWeight](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L16-L64). It is updated only on every inventory change and is not as precise as [CurrentWeight](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L16-L64). Use this instead of [CurrentWeight](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L16-L64) if you need to access weight frequently and do not need gram-to-gram precision)
 
 This class has public methods:
-- **AddItem**
-- **GetByName**
-- **RemoveItem**
-- **HasItem**
-- **CountOf**
-- **TryCombine**
-- **TryUse**
-- **GetItemCompleteName**
+- [AddItem](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L591-L626)
+- [GetByName](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L368-L396)
+- [GetByType](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L362-L366)
+- [RemoveItem](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L628-L657)
+- [HasItem](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L672-L692)
+- [CountOf](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L659-L670)
+- [TryCombine](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L228-L274)
+- [TryUse](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L429)
+- [GetItemCompleteName](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L218-L226)
 
 **AddItem** adds a given item to inventory and rebuilds cache.
 
 **GetByName** returns inventory item by its name if exists.
+
+**GetByType** returns inventory item by its type if exists.
 
 **RemoveItem** removes a given item from the inventory and rebuilds cache.
 
@@ -29,21 +32,21 @@ This class has public methods:
 
 **HasItem** checks if player has given inventory item (using cache).
 
-**TryCombine** executes given items combination, adds resulted item to inventory using **AddItem** method, and returns **InventoryCombinatoryResult**.  Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **InventoryCombinatoryResult** anyway. Items that implement **IInventoryInfiniteItem**  interface will not be affected.
+**TryCombine** executes given items combination, adds resulted item to inventory using **AddItem** method, and returns **InventoryCombinatoryResult**.  Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **InventoryCombinatoryResult** anyway. Items that implement [IInventoryInfiniteItem]([IInventoryInfiniteItem](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/IInventoryInfiniteItem.cs))  interface will not be affected.
 
-**TryUse** method returns **ItemUseResult**. It uses given inventory item. Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **ItemUseResult** anyway. This method will handle water vessels correctly and will notify [Health Engine](https://github.com/vagrod/zara/wiki/Health-Controller) about item consumption if item is a consumable (which will notify **ConsumablesSideEffectsController**, every disease monitor, every active disease and injury stage, and every active **ConsumableTimedTreatment** node as a result). Item that implements **IInventoryInfiniteItem**  interface will not be affected. 
-See **Using Food Items** section below to read about special cases for **FoodItemBase**.
+**TryUse** method returns [ItemUseResult](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L793-L807). It uses given inventory item. Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return [ItemUseResult](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L793-L807) anyway. This method will handle water vessels correctly and will notify [Health Engine](https://github.com/vagrod/zara/wiki/Health-Controller) about item consumption if item is a consumable (which will notify [ConsumablesSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/ConsumablesSideEffectsController.cs), every [disease monitor](https://github.com/vagrod/zara/tree/master/zara-demo/Assets/Zara/Diseases/Monitors), every active disease and injury stage, and every active [ConsumableTimedTreatment](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Treatment/ConsumableTimedTreatment.cs) node as a result). Item that implements [IInventoryInfiniteItem](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/IInventoryInfiniteItem.cs) interface will not be affected. 
+See **Using Food Items** section below to read about special cases for [FoodItemBase](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/FoodItemBase.cs).
 
 **GetItemCompleteName** will return full name of an item including all special postfixes (usually, for resources lookup).
 
-This class also contains constants for commonly used item names: **CommonTools** and **MedicalItems**.
+This class also contains constants for commonly used item names: [CommonTools](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L92-L105) and [MedicalItems](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L107-L133).
 
 ## Inventory Items
-Every inventory item is based on **IInventoryItem** interface (normally, **InventoryItemBase** class or its descender).\
-Members of **IInventoryItem**:
+Every inventory item is based on [IInventoryItem](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs) interface (normally, [InventoryItemBase](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/InventoryItemBase.cs) class or its descender).\
+Members of [IInventoryItem](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/IInventoryItem.cs):
 - **Name** -- name of the item. This name can be used to get item image and localized name string.
 - **Count** of the items of this kind in the inventory
-- **Type** of an item. It can be **Organic**, **Tool**, **Handheld** and/or **Medical**. This property may tell you, in which section in UI this item you should display, and how this item should be treated by the [health engine](https://github.com/vagrod/zara/wiki/Health-Controller) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
+- [Type](https://github.com/vagrod/zara/blob/1f9c25195c50e06351da71bfe2525f857596ddbf/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L66-L73) of an item. It can be **Organic**, **Tool**, **Handheld**, **Clothes** and/or **Medical**. This property may tell you, in which section in UI this item you should display, and how this item should be treated by the [health engine](https://github.com/vagrod/zara/wiki/Health-Controller) and inventory engine. Item can belong to multiple groups at a same time. **Tool** items can be displayed for examle in _Tools_ UI section and thus will be available for combining.
 - **WeightGrammsPerUnit** -- self-explanatory. Describes weight of a single unit of an item.
 
 There are several base classes that fill **Type** property for you. Here is hierarchy of base classes:
@@ -66,7 +69,7 @@ IInventoryItem
                                    |____ InventoryHandheldToolItemBase
                                                     |____ InventoryInfiniteHandheldToolItemBase
 ```
-All "infinite" items implement **IInventoryInfiniteItem** interface and will not be wasted by **InventoryController**. Every particular inventory item is descendant of one of these base classes.\
+All "infinite" items implement [IInventoryInfiniteItem]([IInventoryInfiniteItem](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/Descriptions/IInventoryInfiniteItem.cs)) interface and will not be wasted by [InventoryController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/InventoryController.cs#L66). Every particular inventory item is descendant of one of these base classes.\
 Some classes treated in a special manner and have additional properties:
 - **FoodItemBase** -- tells that the item is a food. This will trigger spoil mechanism and you, for example, can separate it in two in your UI -- "good" and "spoiled" -- groups. See section **Using Food Items** below.
 - **WaterVesselItemBase** -- tells that the item is a water vessel, like flask. This item has doses of water inside, and will trigger "_safe-unsafe_" mechanics, for example, when user collects raw water in a flask that has disinfected water in it. This item is infinite, but can be empty "inside".
