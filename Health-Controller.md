@@ -15,6 +15,8 @@ The main code of this class is being called once per **HealthUpdateInterval** co
 All player parameters are linked to game time, so we can easily fast-forward time in game, and all parameters will be calculated correctly. This is crucial for sleep and blackouts -- where time is being fast-forwarded by minutes or hours. \
 **HealthController** also "animates" current player parameters, so they are not "staying still" all the time.
 
+Generally, the task of the Health Controller is to take the "healthy" ("etalon") player state every HealthUpdateInterval real seconds, add to it all the disease and monitors bonuses, and notify the world outside about the health events if any.
+
 This class contains the following sub-controllers:
 - **WetnessController**
 - **UnderwaterEffectsController**
