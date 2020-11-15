@@ -1,6 +1,6 @@
 [Hyperthermia](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Descriptions/Hyperthermia.cs) is a disease that appears when player is above some [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated).\
 Disease itself does not contain any [treatment procedures](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), and is totally controlled from the [HyperthermiaMonitor](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs).\
-Hypothermia affects player's body temperature, heart rate and blood pressure. 
+Hyperthermia affects player's body temperature, heart rate and blood pressure. 
 
 Hyperthermia starts when player's warmth level goes above the [HyperthermiaWarmthLevelThreshold](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs#L10).
 
