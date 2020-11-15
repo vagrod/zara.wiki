@@ -12,8 +12,8 @@
 [Will my custom Disease / Injury / Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
 [What is Warmth Level and how is it calculated?](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated)\
-[How Hypothermia Works?](https://github.com/vagrod/zara/wiki/How-Hypothermia-Works)\
-[How Hyperthermia Works?](https://github.com/vagrod/zara/wiki/How-Hyperthermia-Works)
+&nbsp;&nbsp;&nbsp;&nbsp;[How Hypothermia Works?](https://github.com/vagrod/zara/wiki/How-Hypothermia-Works)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How Hyperthermia Works?](https://github.com/vagrod/zara/wiki/How-Hyperthermia-Works)
 
 How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep)\
