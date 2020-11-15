@@ -4,7 +4,7 @@ Hypothermia affects player's body temperature, heart rate and blood pressure.
 
 Hyperthermia starts when player's warmth level goes above the [HyperthermiaWarmthLevelThreshold](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs#L10).
 
-To start curing hypothermia:
+To start curing hyperthermia:
 - If initial stage is active -- warmth level must go below `HyperthermiaWarmthLevelThreshold - 6f` and stay there until disease is gone.
 - If worrying stage is active -- warmth level must go below `HyperthermiaWarmthLevelThreshold - 12f` and stay there until disease is gone.
 - If critical stage is active -- warmth level must go below `HyperthermiaWarmthLevelThreshold - 15f` and stay there until disease is gone.
