@@ -25,6 +25,7 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... use Inventory Items (eat, drink, take pills, etc.)](https://github.com/vagrod/zara/wiki/How-to-Use-Items)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... dress and undress](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... put Bandages and make Injections](https://github.com/vagrod/zara/wiki/How-To-Put-Bandages-and-Stuff)\
+&nbsp;&nbsp;&nbsp;&nbsp;[... add health side effects for consumables](https://github.com/vagrod/zara/wiki/How-to-add-Health-Side-Effects-for-Consumables)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... save and load engine state?](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
 
 More In-Depth:\
