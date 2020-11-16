@@ -1,6 +1,6 @@
 [Hypothermia](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Descriptions/Hypothermia.cs) is a disease that appears when player is beyond some [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated).\
 Disease itself does not contain any [treatment procedures](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), and is totally controlled from the [HypothermiaMonitor](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Monitors/HypothermiaMonitor.cs).\
-Hypothermia affects player's body temperature, heart rate and blood pressure. 
+Hypothermia affects player's body temperature, heart rate, blood pressure, fatigue and stamina. Can also result in a food disgust.
 
 Hypothermia starts when player's warmth level goes below the [HypothermiaWarmthLevelThreshold](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/Diseases/Monitors/HypothermiaMonitor.cs#L9).
 
