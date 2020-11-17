@@ -7,8 +7,6 @@ This class is responsible for controlling all player's health parameters, such a
 - Heart Rate
 - Body Temperature
 - Fatigue Level
-- Wetness Level
-- Oxygen Level
 - Movement speed and movement ability
 
 The main code of this class is being called once per [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) constant real seconds (currently, once per second) and modifies player parameters according to environment, player condition (running, walking, falling, sleeping), current side effects, player's current diseases and injuries.\
