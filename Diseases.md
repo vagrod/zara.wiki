@@ -20,7 +20,7 @@ All diseases are descendants from **DiseaseDefinitionBase** abstract class. All 
 Every disease can contain up to 4 disease stages. Each stage is described by **DiseaseStage** class. **StageBuilder** class can be used to describe each disease stage in an easy way by using fluent syntax.\
 Every disease stage describes its healing procedures via **Treatment** fluent node and according **Actions**. Treatment can be described with consumables (such as pills or any food), or with appliance (such as injections or suction pump).
 
-As disease consists of a set of stages, and every stage has its duration, these stages can be imagined as a chain. When disease treatment is started, all chain is being inverted, so disease effects start to go down. When treatment is missed, disease chain is getting inverted back, and disease "goes up" again.
+To read general info about how disease treatment works, see [here](https://github.com/vagrod/zara/wiki/How-disease-treatment-works).
 
 Every disease has the following virtual methods:
 - **Check** (is being called every **HealthUpdateInterval** seconds by **HealthController**)
