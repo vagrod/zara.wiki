@@ -20,5 +20,6 @@ Crafting recipe can result not in an item, but in action, like "water + lit torc
 ``` csharp
 CombinatoryItemBuilder<_item_type_on_which_the_action_is_executed_>.Is<_item_type_on_which_the_action_is_executed_>().Plus<_item_two_>().WithSpecialAction(_value_from_the_ItemsCombination.SpecialActions_enum_).AvailableWhen(items => _validation_function_that_checks_if_action_can_be_done_and_returns_bool_),
 ```
+where `items` is a collection of all player's inventory items. You can use [ItemByType](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Inventory/Combinatory/InventoryItemsCombinatoryFactory.cs#L69-L76) method to quickly get item of needed type from this collection.
 Similarly, any combination with special action can contain any number of items involved, and you also can specify items count as well.\
 The action itself should be handled in the [InventorySpecialActionsProcessor](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Inventory/InventorySpecialActionsProcessor.cs) class, where in the [ProcessAction](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Inventory/InventorySpecialActionsProcessor.cs#L15) method you add your logic when **combination.SpecialAction** is equals to one you specified in a combination above.
