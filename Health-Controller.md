@@ -34,7 +34,7 @@ This class contains the following sub-controllers:
 - Dehydration death
 - Starvation death
 
-**Visual effects (dizziness, blackouts and LSD):**
+**Visual effects (dizziness, blackouts and LSD):**\
 Not the actual visual effects but events that you may [listen to](https://github.com/vagrod/zara/wiki/Handling-Zara-Events) to initiate ones.
 - Disease dizziness
 - Disease blackout
