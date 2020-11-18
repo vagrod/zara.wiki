@@ -23,7 +23,7 @@ This class contains the following sub-controllers:
 - [MedicalAgentsSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/MedicalAgentsSideEffectsController.cs)
 - [ActiveMedicalAgentsMonitorsNode](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Monitors/ActiveMedicalAgentsMonitorsNode.cs)
 
-### HealthController triggers the following game events:
+### HealthController triggers the following [game events](https://github.com/vagrod/zara/wiki/Handling-Zara-Events):
 
 **Health-related deaths (from natural causes):**
 - Disease death
@@ -35,7 +35,7 @@ This class contains the following sub-controllers:
 - Starvation death
 
 **Visual effects (dizziness, blackouts and LSD):**
-
+Not the actual visual effects but events that you may [listen to](https://github.com/vagrod/zara/wiki/Handling-Zara-Events) to initiate ones.
 - Disease dizziness
 - Disease blackout
 - Fatigue dizziness
