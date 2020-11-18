@@ -22,7 +22,7 @@ _worryingStageTreatment = new ConsumableTimedTreatmentNode(DiseaseLevels.Worryin
 ```
 This code example means that to treat this stage, player needs to consume anything from [OseltamivirGroup](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L18) every `90` minutes `3` times AND anything from [AntibioticGroup](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L14) every `80` minutes `4` times.
 
-No matter, what class will you use, you should pass its **OnItemConsumed** method to a [WithConsumable](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L10) method of a **Treatment** fluent node.
+No matter, what class will you use, you should pass its **OnItemConsumed** method to a [WithConsumable](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L10) method of a [Treatment](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L12) fluent node.
 ``` csharp
 .Treatment
     .WithConsumable(_worryingStageTreatment.OnItemConsumed)
