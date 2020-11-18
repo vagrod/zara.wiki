@@ -10,4 +10,4 @@ If player misses his treatment (for example, he had to take pill X in two hours,
 Let's assume that we started to treat third disease stage. This stage describes treatment with pill `X` three times every two hours.\
 We did everything correctly, and the treatment is successful. What will happen? As soon as third stage ends, second stage will be activated, and we now must follow treatment procedures for the second stage, or else treatment will be rendered failed. Second stage is expecting us to take `Y` pill twice every four hours. If we do that, disease will switch to its first stage, with its own treatment procedures that we must follow. If we fail, say, first stage treatment, we must start treating again only the first stage, the stage that we failed to treat; disease will not "roll back" to the third one.
 
-Remember that disease can be as complex as you want, but if you want "one pill to instantly cure" behavior, you can do that too.
+`Remember that disease can be as complex as you want, but if you want "one pill to instantly cure" behavior, you can do that too.`
