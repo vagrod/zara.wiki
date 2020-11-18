@@ -31,7 +31,7 @@ _worryingStageTreatment = new ApplianceTimedTreatmentNode(
 ```
 This code example means that to treat this stage, player should use _SuctionPump_ tool on a body part that caused blood poisoning, and then make anti-venom injection anywhere -- two times, second time `60` minutes later.
 
-No matter, what class will you use, you should pass its **OnApplianceTaken** method to a [WithAppliance](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L12) method of a [Treatment](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L12) fluent node.
+No matter, what class will you use, you should pass its **OnApplianceTaken** method to a [WithAppliance](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentConsumableAction.cs#L12) method of a [Treatment](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/Stages/Fluent/IStageTreatmentNode.cs#L6) fluent node.
 ``` csharp
 .Treatment
     .WithAppliance(_worryingStageTreatment.OnApplianceTaken)
