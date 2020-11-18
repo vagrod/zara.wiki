@@ -13,7 +13,7 @@ The main code of this class is being called once per [HealthUpdateInterval](http
 All player parameters are linked to game time, so we can easily fast-forward time in game, and all parameters will be calculated correctly. This is crucial for sleep and blackouts -- where time is being fast-forwarded by minutes or hours. \
 [HealthController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) also "animates" current player parameters, so they are not "staying still" all the time.
 
-Generally, the task of the Health Controller is to take the "healthy" ("etalon") player state every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) real second, add to it all the disease and monitors bonuses, update all disease and medical monitors and notify the world outside about the health events if any.
+Generally speaking, the task of the Health Controller is to take the "healthy" ("etalon") player state every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) real second, add to it all the disease and monitors bonuses, update all disease and medical monitors and notify the world outside about the health events if any.
 
 This class contains the following sub-controllers:
 - [UnderwaterEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/UnderwaterHealthEffectsController.cs)
