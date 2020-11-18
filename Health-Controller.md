@@ -1,4 +1,4 @@
-This class is responsible for controlling all player's health parameters, such as:
+[HealthController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs) class is responsible for controlling all player's health parameters, such as:
 - Food Level
 - Water Level
 - Stamina
@@ -9,7 +9,7 @@ This class is responsible for controlling all player's health parameters, such a
 - Fatigue Level
 - Movement speed and movement ability
 
-The main code of this class is being called once per [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) constant real seconds (currently, once per second) and modifies player parameters according to environment, player condition (running, walking, falling, sleeping), current side effects, player's current diseases and injuries.\
+The main code of this class is being called once per [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) constant real seconds (currently, once per second) and modifies player parameters according to environment, player condition (running, walking, sleeping, etc.), current side effects, player's current diseases and injuries.\
 All player parameters are linked to game time, so we can easily fast-forward time in game, and all parameters will be calculated correctly. This is crucial for sleep and blackouts -- where time is being fast-forwarded by minutes or hours. \
 [HealthController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) also "animates" current player parameters, so they are not "staying still" all the time.
 
