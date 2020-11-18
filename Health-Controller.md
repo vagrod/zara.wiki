@@ -64,7 +64,7 @@ Not the actual visual effects but events that you may [listen to](https://github
 - [Hypothermia](https://github.com/vagrod/zara/wiki/How-Hypothermia-Works) death
 - [Hyperthermia](https://github.com/vagrod/zara/wiki/How-Hyperthermia-Works) death
 - Drowning death (when oxygen ends)
-- Drowning event (when stamina ends)
+- Drowning event (when stamina ends while underwater)
 
 **Other events:**
 - Player freezed by inventory overload
