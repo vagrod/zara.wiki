@@ -42,7 +42,7 @@ public override void OnResumeDisease()
 
 And on [Check](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/Diseases/DiseaseDefinitionBase.cs#L30-L33) override method you should call **Check** method of all your treatment nodes:
 ``` csharp
-public override void Check(ActiveDisease disease, GameController gc)
+public override void Check(ActiveDisease disease, IGameController gc)
 {
     _initialStageTreatment.Check(disease, gc);
     _progressingStageTreatment.Check(disease, gc);
