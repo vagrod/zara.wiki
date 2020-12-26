@@ -16,6 +16,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[How Hypothermia Works?](https://github.com/vagrod/zara/wiki/How-Hypothermia-Works)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Hyperthermia Works?](https://github.com/vagrod/zara/wiki/How-Hyperthermia-Works)
 
+[Can I use multiple instances of Zara (multiple "persons")?](https://github.com/vagrod/zara/wiki/.NetCore-Demo-Notes)
+
 How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... read health status](https://github.com/vagrod/zara/wiki/How-To-Read-Vitals)\
