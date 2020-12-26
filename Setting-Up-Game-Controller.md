@@ -48,6 +48,24 @@ public class GameController : MonoBehaviour, IGameController {
 
         // Here should be your logic to progress _dateTime: Zara will not work if time is staying still
     }
+
+#region IGameController Implementation -- Required by Zara
+
+    public DateTime? WorldTime => _dateTime;
+
+    public IPlayerStatus Player => _player;
+
+    public BodyStatusController Body => _body;
+
+    public IWeatherDescription Weather => _weather;
+
+    public HealthController Health => _health;
+
+    public InventoryController Inventory => _inventory;
+
+    public TimesOfDay TimeOfDay => _timeOfDay;
+
+#endregion
 }
 ```
 
