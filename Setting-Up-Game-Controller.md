@@ -1,4 +1,5 @@
-`IGameController` interface provides Zara with access to the [player status](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status) and [weather description](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Desctiption).
+`IGameController` interface provides Zara with access to the [player status](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status) and [weather description](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Desctiption).\
+You can also look at `IGameController` this way: every `IGameController` instance represents a separate "person" with its own inventory, health, clothes and such. 
 
 We need to implement `IGameController` and initialize the engine from there (I'll be using Unity syntax here as an example):
 
