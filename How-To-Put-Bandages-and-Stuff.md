@@ -5,7 +5,7 @@ More about crafting and inventory engine [here](https://github.com/vagrod/zara/w
 Bandages, splints and all other similar stuff is a part of **Appliances**. **Appliance** can be a syringe with something for example, but here we're talking about appliances that you can wear. Most of the times we're talking medical stuff.
 
 Let's take the bandage example. In this example `bandage` is a descendant of [InventoryMedicalToolItemBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/InventoryMedicalToolItemBase.cs) taken from the inventory.\
-To put a bandage onto your character, you need to decide where to put it. For this you have the [BodyParts](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Injuries/ActiveInjury.cs#L11-L40) enum.
+To put a bandage onto your character, you need to decide where to put it. For this you have the [BodyParts](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L12-L41) enum.
 1. You need to use the item correctly
 ``` csharp
 var usageResult = _gc.Inventory.TryUse(bandage, checkOnly: false);
