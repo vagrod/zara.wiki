@@ -2,7 +2,7 @@
 Disease itself does not contain any [treatment procedures](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), and is totally controlled from the [HyperthermiaMonitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs).\
 Hyperthermia affects player's body temperature, heart rate, blood pressure, fatigue and stamina. Can also result in a food disgust and inability to run.
 
-Hyperthermia starts when player's warmth level goes above the [HyperthermiaWarmthLevelThreshold](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs#L10).
+Hyperthermia starts when player's warmth level goes above the [HyperthermiaWarmthLevelThreshold](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/HyperthermiaMonitor.cs#L10).
 
 To start curing hyperthermia:
 - If initial stage is active -- warmth level must go below `HyperthermiaWarmthLevelThreshold - 6f` and stay there until disease is gone.
