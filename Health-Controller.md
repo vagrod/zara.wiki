@@ -1,4 +1,4 @@
-[HealthController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs) class is responsible for controlling all player's health parameters, such as:
+[HealthController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs) class is responsible for controlling all player's health parameters, such as:
 - Food Level
 - Water Level
 - Stamina
@@ -9,19 +9,19 @@
 - Fatigue Level
 - Movement speed and movement ability
 
-The main code of this class is being called once per [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) constant real seconds (currently, once per second) and modifies player parameters according to environment, player condition (running, walking, sleeping, etc.), current side effects, player's current diseases and injuries.\
+The main code of this class is being called once per [HealthUpdateInterval](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L22) constant real seconds (currently, once per second) and modifies player parameters according to environment, player condition (running, walking, sleeping, etc.), current side effects, player's current diseases and injuries.\
 All player parameters are linked to game time, so we can easily fast-forward time in game, and all parameters will be calculated correctly. This is crucial for sleep and blackouts -- where time is being fast-forwarded by minutes or hours. \
-[HealthController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) also ["animates"](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L672-L712) current player parameters, so they are not "staying still" all the time.
+[HealthController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L22) also ["animates"](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L672-L712) current player parameters, so they are not "staying still" all the time.
 
-Generally speaking, the task of the Health Controller is to [take the "healthy" ("etalon") player state](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L419-L423) every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L22) real second, add to it all the [disease](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L478-L532) and [monitors bonuses](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L598-L628), [update all disease and medical monitors](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L435-L436) and [notify](https://github.com/vagrod/zara/blob/72fba2f09dfcb961a88398cc4bbcf3cb3dc9a269/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L578-L587) the world outside about the health events if any.
+Generally speaking, the task of the Health Controller is to [take the "healthy" ("etalon") player state](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L419-L423) every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L22) real second, add to it all the [disease](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L478-L532) and [monitors bonuses](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L598-L628), [update all disease and medical monitors](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L435-L436) and [notify](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L578-L587) the world outside about the health events if any.
 
 This class contains the following sub-controllers:
-- [UnderwaterEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/UnderwaterHealthEffectsController.cs)
-- [RunningHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/RunningHealthEffectsController.cs)
-- [FatigueHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/FatigueHealthEffectsController.cs)
-- [InventoryHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs)
-- [MedicalAgentsSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/SideEffects/MedicalAgentsSideEffectsController.cs)
-- [ActiveMedicalAgentsMonitorsNode](https://github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/Diseases/Monitors/ActiveMedicalAgentsMonitorsNode.cs)
+- [UnderwaterEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/UnderwaterHealthEffectsController.cs)
+- [RunningHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/RunningHealthEffectsController.cs)
+- [FatigueHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/FatigueHealthEffectsController.cs)
+- [InventoryHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs)
+- [MedicalAgentsSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/MedicalAgentsSideEffectsController.cs)
+- [ActiveMedicalAgentsMonitorsNode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/ActiveMedicalAgentsMonitorsNode.cs)
 
 ### HealthController triggers the following [game events](https://github.com/vagrod/zara/wiki/Handling-Zara-Events):
 
@@ -70,14 +70,14 @@ Not the actual visual effects but events that you may [listen to](https://github
 - Player freezed by inventory overload
 
 **HealthController** contains the following public properties:
-- [Status](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L353) (current core health parameters)
-- [IsTired](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L252-L255) 
-- [IsExhausted](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L257-L260) 
-- [IsExtremelyExhausted](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L262-L265) 
-- [IsSleepDisorder](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L217-L228)
-- [IsSleepAllowedByMedicine](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L230-L245)
-- [IsInventoryOverload](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L267-L270)
-- [UnconsciousMode](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L272)
-- [Medicine](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L212-L215)
+- [Status](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L353) (current core health parameters)
+- [IsTired](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L252-L255) 
+- [IsExhausted](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L257-L260) 
+- [IsExtremelyExhausted](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L262-L265) 
+- [IsSleepDisorder](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L217-L228)
+- [IsSleepAllowedByMedicine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L230-L245)
+- [IsInventoryOverload](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L267-L270)
+- [UnconsciousMode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L272)
+- [Medicine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L212-L215)
 
-[UnconsciousMode](https://github.com/vagrod/zara/blob/bc7127e783df722532c5387d77c2ab9961c0f55e/zara-demo/Assets/Zara/HealthEngine/HealthController.cs#L272) can be set from outside. If `true`, this flag tells [HealthController](github.com/vagrod/zara/blob/master/zara-demo/Assets/Zara/HealthEngine/HealthController.cs) to trigger **Unconscious Mode** behavior (this property is true when player is sleeping for example). In this mode some optional checks are not being made, but health update frequency is increased.
+[UnconsciousMode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L272) can be set from outside. If `true`, this flag tells [HealthController](github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs) to trigger **Unconscious Mode** behavior (this property is true when player is sleeping for example). In this mode some optional checks are not being made, but health update frequency is increased.
