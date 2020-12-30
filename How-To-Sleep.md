@@ -22,4 +22,4 @@ private void ProgressTimeMethod(DateTime newTime){
 
 Time is progressing during the sleeping, and health checks are still made -- so character can die in a sleep from a disease or blood loss for example. Some [disease monitors](https://github.com/vagrod/zara/wiki/Disease-Monitors) are increasing chances of death when character is sleeping.
 
-[Sleep](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Player/BodyStatusController.cs#L74) method will return **false** if player is not tired or cannot sleep because of the [disease](https://github.com/vagrod/zara/wiki/Diseases) or [medical agent](https://github.com/vagrod/zara/wiki/Medical-Agents) effects.
+[Sleep](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L74) method will return **false** if player is not tired or cannot sleep because of the [disease](https://github.com/vagrod/zara/wiki/Diseases) or [medical agent](https://github.com/vagrod/zara/wiki/Medical-Agents) effects.
