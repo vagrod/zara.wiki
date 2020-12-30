@@ -89,5 +89,5 @@ Using this approach, we can save any complex class into the contract that contai
 
 Contracts layer allows to set up and change how the overall state is being serialized, without altering the save-load logic at all. Saving logic that lives inside every [IAcceptsStateChange](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Essentials/StateManaging/IAcceptsStateChange.cs)-based class is totally separated from the serialization and deserialization logic.
 
-If you are using serialization that require special attributes to be applied (like XML serialization), change contract objects to your liking in this folder: [/Zara/Essentials/StateManaging/Contracts](https://github.com/vagrod/zara/tree/master/zara-demo/Assets/Zara/Essentials/StateManaging/Contracts)\
+If you are using serialization that require special attributes to be applied (like XML serialization), change contract objects to your liking in this folder: [/Zara/Essentials/StateManaging/Contracts](https://github.com/vagrod/zara/tree/master/zara-demo-unity/Assets/Zara/Essentials/StateManaging/Contracts)\
 As long as you do not remove or rename any of the existing fields, nothing will break. All contract data is presented by fields, but you can change them to properties for example if you need so, and add some attributes to them.
