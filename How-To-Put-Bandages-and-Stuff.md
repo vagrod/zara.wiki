@@ -21,7 +21,7 @@ if (isUsed)
 }
 ...
 ```
-Done. You can access all active appliances with [_gc.Body.Appliances](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L66) collection.\
-To remove appliance, simply remove the item from the [_gc.Body.Appliances](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L66) collection.
+Done. You can access all active appliances with [_gc.Body.Appliances](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L98) collection.\
+To remove appliance, simply remove the item from the [_gc.Body.Appliances](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L98) collection.
 
 If appliance was an injection ([InventoryMedicalItemBase.MedicineKind](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/InventoryMedicalItemBase.cs#L14-L16) = [Appliance](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/InventoryMedicalItemBase.cs#L10)), then nothing will appear in [_gc.Body.Appliances](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs#L66), but [medical agents](https://github.com/vagrod/zara/wiki/Medical-Agents) will be affected.
