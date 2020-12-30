@@ -10,7 +10,7 @@ var timeWhenBecomeActive = _gc.WorldTime.Value;
 _gc.Health.Status.ActiveDiseases.Add(new ZaraEngine.Diseases.ActiveDisease(_gc, disease, timeWhenBecomeActive));
 ```
 
-If disease requires a bodypart to be present ([RequiresBodyPart](https://github.com/vagrod/zara/blob/0f3c54ea207305dae724a0e8fd9ae9b9f54a308f/zara-demo/Assets/Zara/Diseases/DiseaseDefinitionBase.cs#L28)=**true**), you need to create [ActiveInjury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an_Injury) as well and link them:
+If disease requires a bodypart to be present ([RequiresBodyPart](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/DiseaseDefinitionBase.cs#L28)=**true**), you need to create [ActiveInjury](https://github.com/vagrod/zara/wiki/How-To-Spawn-an_Injury) as well and link them:
 ``` csharp
 var disease = new ZaraEngine.Diseases.VenomPoisoning();
 var timeWhenBecomeActive = _gc.WorldTime.Value;
