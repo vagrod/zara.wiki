@@ -27,7 +27,7 @@ After that you can build the solution and run demo.
 ---
 
 Similarly to the [.Net Core demo](https://github.com/vagrod/zara/wiki/.NetCore-Demo-Notes), this demo uses [Person](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/Person.cs) class and [IPerson](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/IPerson.cs) interface.\
-In a [component](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/PersonEntity.cs), we declare and create our [Zara instance](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/PersonEntity.cs#L35), configuring the weather, initializing our in-game time.\
+In a [component](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/PersonEntity.cs), we declare and create our [Zara instance](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/PersonEntity.cs#L35), configure the weather, initialize our in-game time.\
 After that, on [Update](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/PersonEntity.cs#L54) we're updating our game time and displaying health stats on a screen.
 
 And not forgetting to initialize Zara randomizer, [here](https://github.com/vagrod/zara/blob/master/zara-demo-cryengine/Code/Game/Game.cs#L45).
