@@ -1,4 +1,5 @@
 This example demonstrates the basic set up you need to start using Zara in your CryEngine project.
+![CryEngine Zara Demo](http://imw.su/cryengine-demo.png)
 
 ---
 **IMPORTANT:**
