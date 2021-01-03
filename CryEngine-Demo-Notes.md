@@ -1,4 +1,5 @@
-This example demonstrates the basic set up you need to start using Zara in your CryEngine project.
+[This example](https://github.com/vagrod/zara/tree/master/zara-demo-cryengine) demonstrates the basic set up you need to start using Zara in your CryEngine project.
+
 ![CryEngine Zara Demo](http://imw.su/cryengine-demo.png)
 
 ---
