@@ -22,7 +22,7 @@ This will reference Zara engine files from Unity demo.
 
 You can download Zara from the [Releases](https://github.com/vagrod/zara/releases) page and copy Zara folder from the archive to the `...\zara-demo-cryengine\Code\Game` location, open VisualStudio and add Zara folder manually to the project.
 
-After that you can build the solution and run demo.
+After that you can build the solution and run the demo.
 
 ---
 
