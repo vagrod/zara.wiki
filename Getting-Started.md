@@ -9,7 +9,7 @@ So, first thing we should do is to implement two interfaces:
 
 [How To Set Up PlayerStatus Class](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status)
 
-[How To Set Up WeatherDescription Class](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Desctiption)
+[How To Set Up WeatherDescription Class](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description)
 
 
 After that we need to create an implementation of [IGameController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/IGameController.cs) interface, as it shown [here](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)
