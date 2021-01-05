@@ -1,4 +1,4 @@
-There is a place where you can describe how clothes that player wear affects its health parameters. It is described in the [ClothesSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/ClothesSideEffectsController.cs).
+There is a place where you can describe how clothes that player is wearing affects its health parameters. It is described in the [ClothesSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/ClothesSideEffectsController.cs).
 
 This controller already has code that will adjust player stamina, run speed, body temperature and heart rate according to the weight of clothes that player has at the moment.\
 The [Check](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/ClothesSideEffectsController.cs#L60) method is called every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L22) real seconds to refresh the state.
