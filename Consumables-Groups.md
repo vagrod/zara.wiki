@@ -1,7 +1,10 @@
 Consumables groups are used to aggregate certain types of consumable inventory items. For example, some particular kind of food can have the same effect as the antibiotic pill when consumed -- so this food item type and antibiotic pills can be grouped to form the Antibiotic consumables group.
 
-These groups are used in a [disease treatment](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), so, for example, any food from the Antibiotics group consumed will be treated by the disease treatment node just like the antibiotic pill.
+### Where are they used?
+These groups are used in a [disease treatment](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), so, for example, any food from the Antibiotics group consumed will be treated by the disease treatment node just like the antibiotic pill.\
+Also, [Medical Agents](https://github.com/vagrod/zara/wiki/Medical-Agents) are using consumables groups to track the active substances in the blood.
 
+### Where to look?
 Consumables groups are described in a [MedicalConsumablesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs) class.\
 `MedicalConsumablesGroup` constructor receives a list of inventory items `names` that should be grouped in this manner. One item can be a part of any number of groups, and disease treatment will handle this case correctly, but [GetRelevantMedicalGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L21) method will return in this case only the first group it finds.
 
