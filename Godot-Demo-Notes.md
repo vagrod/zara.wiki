@@ -6,4 +6,4 @@ This example uses the [Player node](https://github.com/vagrod/zara/blob/master/z
 
 In our [Startup](https://github.com/vagrod/zara/blob/master/zara-demo-godot/src/Startup.cs) scene we pass our player object to our [GUI overlay](https://github.com/vagrod/zara/blob/master/zara-demo-godot/src/GUI.cs) for it to handle stats update on a screen.
 
-The project was created and tested on Godot-mono stable build. Project (csproj) file links Zara code from the unity demo folder.
+The project was created and tested on Godot-mono stable build. Project (csproj) file [links Zara code](https://github.com/vagrod/zara/blob/master/zara-demo-godot/zara-demo-godot.csproj#L27-L29) from the unity demo folder.
