@@ -3,16 +3,16 @@ Consumables groups are used to aggregate certain types of consumable inventory i
 These groups are used in a [disease treatment](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), so, for example, any food from the Antibiotics group consumed will be treated by the disease treatment node just like the antibiotic pill.
 
 Consumables groups are described in a [MedicalConsumablesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs) class.\
-`MedicalConsumablesGroup` constructor receives a list of inventory items `names` that should be grouped in this manner. One item can be a part of any number of groups, and disease treatment will handle this case correctly, but `GetRelevantMedicalGroup` method will return in this case only the first group it finds.
+`MedicalConsumablesGroup` constructor receives a list of inventory items `names` that should be grouped in this manner. One item can be a part of any number of groups, and disease treatment will handle this case correctly, but [GetRelevantMedicalGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L21) method will return in this case only the first group it finds.
 
 This class has a number of methods to help with finding groups and performing checks:
-- GetRelevantMedicalGroup
-- IsApplicableToGroup
+- [GetRelevantMedicalGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L21)
+- [IsApplicableToGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L68-L71)
 
-Static `GetRelevantMedicalGroup` method will check if the given consumable inventory item belongs to any group, and return this group. It will return null otherwise.\
-`IsApplicableToGroup` will check if a given inventory item belongs to this consumable group and return boolean.
+Static [GetRelevantMedicalGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L21) method will check if the given consumable inventory item belongs to any group, and return this group. It will return null otherwise.\
+[IsApplicableToGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L68-L71) will check if a given inventory item belongs to this consumable group and return boolean.
 
-You can also merge two group together using the `+` operator, like\
+You can also merge two group together using the [+ operator](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L82-L91), like\
 `var newGroup = MedicalConsumablesGroup.SedativeGroup + MedicalConsumablesGroup.AspirinGroup;`
 
 By default, Zara has these consumables groups:
