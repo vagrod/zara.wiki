@@ -1,6 +1,6 @@
 # Treatment with single type of medical consumables
 
-To describe disease treatment by a single type of "pills" (like [OseltamivirGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L18)), [ConsumableTimedTreatment](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Treatment/ConsumableTimedTreatment.cs) class is used. More on consumable groups [here](https://github.com/vagrod/zara/wiki/Inventory-Controller#medical-consumables-groups).\
+To describe disease treatment by a single type of "pills" (like [OseltamivirGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L18)), [ConsumableTimedTreatment](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Treatment/ConsumableTimedTreatment.cs) class is used. More on consumable groups [here](https://github.com/vagrod/zara/wiki/Consumables-Groups).\
 It takes level of seriousness that is treated by this instance, medical consumables group (see [Inventory Engine](https://github.com/vagrod/zara/wiki/Inventory-Controller)), timing and count from a constructor. If consumable should be taken only once, you can omit two last parameters.
 For example:
 ``` csharp
