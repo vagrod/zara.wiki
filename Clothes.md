@@ -33,3 +33,6 @@ Members of a group are not actual inventory items, but **string**s, their **Name
 
 ### How Water and Cold Resistances are being calculated?
 These resistances are calculated in a [WetnessController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/WetnessController.cs) and [BodyStatusController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/BodyStatusController.cs) as a sum of WaterResistance/ColdResistance of all clothing, plus bonus from the [ZaraEngine.Inventory.ClothesGroups](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs) if any.
+
+### Clothes side effects
+You can adjust how clothes player is wearing affects his health parameters (such as stamina, run speed, etc.) More on it [here](https://github.com/vagrod/zara/wiki/Clothes-Side-Effects).
