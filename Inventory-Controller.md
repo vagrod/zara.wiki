@@ -92,7 +92,7 @@ Every water vessel has its **Name** and [NamePostfix](https://github.com/vagrod/
 
 ## Medical Consumables Groups
 By design, many medical pills can be replaced with some food items (plants or something else). For this purpose [MedicalConsumablesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs) class exist. It describes list of consumable items that are treated identically by [ConsumableTimedTreatment](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Treatment/ConsumableTimedTreatment.cs) (for healing a disease) and other nodes.\
-List of such groups are described in [MedicalConsumablesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs) class (for example, [AntibioticGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L14))./
+List of such groups are described in [MedicalConsumablesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs) class (for example, [AntibioticGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalConsumablesGroup.cs#L14)).\
 More on it [here](https://github.com/vagrod/zara/wiki/Consumables-Groups).
 
 ## Describing Combinations for Crafting
