@@ -1,4 +1,4 @@
-Consumables groups are used to aggregate certain types of consumable inventory items, for example some kind of food can have the same effect as the antibiotic pill when consumed, so this food item type and antibiotic pills can be grouped to form the Antibiotic consumables group.
+Consumables groups are used to aggregate certain types of consumable inventory items. For example, some particular kind of food can have the same effect as the antibiotic pill when consumed -- so this food item type and antibiotic pills can be grouped to form the Antibiotic consumables group.
 
 These groups are used in a [disease treatment](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment), so, for example, any food from the Antibiotics group consumed will be treated by the disease treatment node just like the antibiotic pill.
 
