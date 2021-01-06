@@ -33,4 +33,4 @@ OseltamivirGroup
 SedativeGroup
 ```
 
-There is also similar [MedicalAppliancesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalAppliancesGroup.cs) class that is used for [injury treatment](https://github.com/vagrod/zara/wiki/Injuries) It combines in a similar way items that can be applied to the wound.
+There is also similar [MedicalAppliancesGroup](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/MedicalAppliancesGroup.cs) class that is used for [injury treatment](https://github.com/vagrod/zara/wiki/Injuries). It combines in a similar way items that can be applied to the wound.
