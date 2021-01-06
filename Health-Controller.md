@@ -78,6 +78,6 @@ Not the actual visual effects but events that you may [listen to](https://github
 - [IsSleepAllowedByMedicine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L230-L245)
 - [IsInventoryOverload](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L267-L270)
 - [UnconsciousMode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L272)
-- [Medicine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L212-L215)
+- [Medicine](https://github.com/vagrod/zara/wiki/Medical-Agents)
 
 [UnconsciousMode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L272) can be set from outside. If `true`, this flag tells [HealthController](github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs) to trigger **Unconscious Mode** behavior (this property is true when player is sleeping for example). In this mode some optional checks are not being made, but health update frequency is increased.
