@@ -15,7 +15,7 @@ Status.HasActiveOrScheduled<Fracture>
 ```
 To get active injury (will return [ActiveInjury](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Injuries/ActiveInjury.cs) instance), call [GetActive](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthState.cs#L168-L182); or to get injury that is active now or will be activated later, call [GetActiveOfScheduled](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthState.cs#L184-L198) method.
 
-All injuries are descendants from [InjuryBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Injuries/InjuryBase.cs) abstract class anddeclared in **ZaraEngine.Injuries** namespace.\
+All injuries are descendants from [InjuryBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Injuries/InjuryBase.cs) abstract class declared in **ZaraEngine.Injuries** namespace.\
 Injuries are very similar to diseases. They also can contain up to 4 stages, they also have fluent language through [InjuryStageBuilder](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Injuries/Stages/Fluent/InjuryStageBuilder.cs) class and have chain inversion logic. But they do not have monitors and invert-back abilities.
 
 ## Describing Injury Treatment (appliances)
