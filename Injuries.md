@@ -31,7 +31,7 @@ _initialStageTreatment = new ToolsOnlyInjuryTreatment(MedicalAppliancesGroup.Ant
 ```
 This code means that this injury stage should be treated by applying AntisepticSponge, and then, in a margin of 10 game minutes, Bandage should be applied. After that injury will be declared healed.
 
-Every injury applies to a specific body part (**ZaraEngine.Injuries.BodyParts** enum) and have ability to trigger any disease on any stage with some probability (for example DeepCut injury can trigger BloodPoisoning disease on Worrying stage with 35% chance).  
+Every injury applies to a specific body part (**ZaraEngine.Player.BodyParts** enum) and have ability to trigger any disease on any stage with some probability (for example DeepCut injury can trigger BloodPoisoning disease on Worrying stage with 35% chance).  
 If triggering disease requires body part, body part for disease will be passed from "parent" injury.
 
 If needed tool applied to a body part that is different from the one that was described in **ActiveInjury**, **ToolsOnlyInjuryTreatment** will not "count" this tool as a treatment action for this injury.
