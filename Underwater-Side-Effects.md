@@ -2,3 +2,5 @@ To adjust how player reacts to being under water, look at the [UnderwaterHealthE
 It checks if under-water state is changed or not, measuring game time that player spent under the water and alters player's oxygen level as well as his heart rate and blood pressure if needed. This controller also triggers the Drowning death [event](https://github.com/vagrod/zara/wiki/Handling-Zara-Events).
 
 Of course you can alter this behavior to suit your game needs.
+
+There is also [StartDrowning](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L26) game event that is [triggered](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L743) from the [HealthController](https://github.com/vagrod/zara/wiki/Health-Controller) when player loses stamina while swimming or being under water.
