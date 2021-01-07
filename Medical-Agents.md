@@ -33,3 +33,5 @@ if (_gc.Health.Medicine.IsAntiVenomActive) {
 You can check if any agents are active with [IsAnyAgentActive](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/ActiveMedicalAgentsMonitorsNode.cs#L51) property.
 
 [Medicine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L212-L215) is used, for example, in [MedicalAgentsSideEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/MedicalAgentsSideEffectsController.cs) class to calculate the impact on player's vitals from all the medicine and substances he took.
+
+When player [consumes something](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L1285), `HealthController` [notifies medical agents monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L1298) that in turn [updates every medical agent](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/ActiveMedicalAgentsMonitorsNode.cs#L157).
