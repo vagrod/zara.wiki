@@ -1,3 +1,5 @@
 Inventory has a limit to its weight. This limit can be adjusted by tweaking the [MaximumInventoryWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L12) constant.
 
 The more player is carrying the slower he walks. This behavior can be tweaked in the [InventoryHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs).
+
+[Fatigue and stamina are affected](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L475-L497) by the weight of the inventory. The more player is carrying the faster he gets tired and faster he loses his stamina. This is true only when he is walking/running or swimming. Standing with heavy inventory does nothing. These effects [are ignored](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L475) if player has active [Epinephrine medical agent](https://github.com/vagrod/zara/wiki/Medical-Agents) in his blood.
