@@ -23,4 +23,4 @@ if (ProbabilityOfRain.WillHappen()) {
 `0.WillHappen()` will always return <font color="blue">false</font>.\
 `100.WillHappen()` will always return <font color="blue">true</font>.
 
-This `WillHappen` method calls Zara's randomization function that was set during the [engine set up](https://github.com/vagrod/zara/wiki/Getting-Started).
+This `WillHappen` method calls Zara's randomization function that was set during the [engine set up](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller).
