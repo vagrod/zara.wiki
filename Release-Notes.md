@@ -2,7 +2,7 @@
 - [Carrying weight](https://github.com/vagrod/zara/wiki/About-inventory-weight) now affects fatigue and stamina when walking/running or swimming
 - Wind speed affects [drying rate](https://github.com/vagrod/zara/wiki/What-Is-Wetness-Level-and-How-Is-It-Calculated) as well
 
-#### List of changed files:
+#### List of changed files in comparison to v1.04:
 ```
 Zara/HealthEngine/HealthController.cs
 Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs
