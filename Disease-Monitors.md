@@ -19,3 +19,5 @@ Here is generic disease monitor task (on the example of [FluMonitor](https://git
 [Angina disease monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/AnginaMonitor.cs) also looks into what player consumed and when:
 - If [environment temperature](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description) is low enough, and player consumed some kind of [liquid](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/WaterVesselItemBase.cs), monitor looks at its [last boil time](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/WaterVesselItemBase.cs#L25). 
 - Overall chance of activating (or spawning) `Angina` disease after player drinking something, depends on the environment temperature and how "hot/warm" consumed liquid is -- depending on its boil time. This chance is additionally increased if player already has active `Flu`.
+
+These are only examples, and you can write any crazy logic in your own disease monitors :)
