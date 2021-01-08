@@ -13,7 +13,7 @@ To add a new disease monitor, describe it in a class that inherits [DiseaseMonit
 ### Examples
 
 Here is generic disease monitor task (on the example of [FluMonitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/FluMonitor.cs)):
-- It looks at player's [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated) and if he's very cold, monitor re-activates the existing flu immediately. If no active `Flu` found, it schedules new `Flu` disease to activate in a random span between `35` and `120` game minutes.
+- It looks at player's [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated) and if he's very cold, monitor re-activates the existing flu immediately. If no active `Flu` found, it schedules new `Flu` disease to activate later in a random span between `35` and `120` game minutes.
 - If player [is wet](https://github.com/vagrod/zara/wiki/What-Is-Wetness-Level-and-How-Is-It-Calculated) and his [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated) is low (he is cold and wet), [chance](https://github.com/vagrod/zara/wiki/Handling-Probabilities) of getting flu is [set to high](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/FluMonitor.cs#L99). If it's a night time, this chance is increased even more. If this final probability is randomly chosen to happen, `Flu` is getting re-activated or added, like described above.
 
 [Angina disease monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/AnginaMonitor.cs) also looks into what player consumed and when:
