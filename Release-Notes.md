@@ -5,7 +5,7 @@
 ---
 
 ---
-### **v1.04**:
+### **v1.04** (current):
 Breaking changes in comparison to **1.03** and below:
 - All Zara events now have an argument "IGameController sender" to distinguish between instances in a multi-person scenario.
 - Enum BodyParts moved from ZaraEngine.Injuries namespace to ZaraEngine.Player namespace.
