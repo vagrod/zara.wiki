@@ -12,6 +12,7 @@
 [More about inventory weight](https://github.com/vagrod/zara/wiki/About-inventory-weight)\
 [Will my custom Disease / Injury / Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
 [How disease treatment works?](https://github.com/vagrod/zara/wiki/How-disease-treatment-works)\
+[What are Medical Agents and how they work?](https://github.com/vagrod/zara/wiki/Medical-Agents)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
 [Consumables Groups - what are they?](https://github.com/vagrod/zara/wiki/Consumables-Groups)\
 [What is Warmth Level and how is it calculated?](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated)\
@@ -43,6 +44,5 @@ More In-Depth:\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Consumables and Pills](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[What are Disease Monitors and how they work](https://github.com/vagrod/zara/wiki/Disease-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Injuries work](https://github.com/vagrod/zara/wiki/Injuries)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[What are Medical Agents and how they work](https://github.com/vagrod/zara/wiki/Medical-Agents)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Health Side Effects](https://github.com/vagrod/zara/wiki/Health-Side-Effects)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How State Management works](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
