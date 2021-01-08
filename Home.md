@@ -11,7 +11,8 @@
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)\
 [More about inventory weight](https://github.com/vagrod/zara/wiki/About-inventory-weight)\
 [Will my custom Disease / Injury / Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
-[How disease treatment works?](https://github.com/vagrod/zara/wiki/How-disease-treatment-works)\
+[How Disease treatment works?](https://github.com/vagrod/zara/wiki/How-disease-treatment-works)\
+[What are Disease Monitors and how they work?](https://github.com/vagrod/zara/wiki/Disease-Monitors)\
 [What are Medical Agents and how they work?](https://github.com/vagrod/zara/wiki/Medical-Agents)\
 [Clothes and Clothes Groups - what are they?](https://github.com/vagrod/zara/wiki/Clothes)\
 [Consumables Groups - what are they?](https://github.com/vagrod/zara/wiki/Consumables-Groups)\
@@ -42,7 +43,6 @@ More In-Depth:\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Diseases work](https://github.com/vagrod/zara/wiki/Diseases)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Appliances and Injections](https://github.com/vagrod/zara/wiki/Appliances-(injections)-Treatment)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Treatment with Consumables and Pills](https://github.com/vagrod/zara/wiki/Consumables-(pills)-Treatment)\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[What are Disease Monitors and how they work](https://github.com/vagrod/zara/wiki/Disease-Monitors)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Injuries work](https://github.com/vagrod/zara/wiki/Injuries)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Health Side Effects](https://github.com/vagrod/zara/wiki/Health-Side-Effects)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How State Management works](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load))
