@@ -1,0 +1,3 @@
+Inventory has a limit to its weight. This limit can be adjusted by tweaking the [MaximumInventoryWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L12) constant.
+
+The more player is carrying the slower he walks. This behavior can be tweaked in the [InventoryHealthEffectsController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs).
