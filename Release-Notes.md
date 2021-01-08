@@ -10,7 +10,7 @@ Zara/Essentials/StateManaging/Snippets/InventoryHealthEffectsSnippet.cs
 Zara/Essentials/StateManaging/Contracts/InventoryHealthEffectsContract.cs
 Zara/Player/WetnessController.cs
 
-Removed unnecessary Serializeble attributes here:
+Removed unnecessary Serializable attributes here:
 Zara/Inventory/InventoryController.cs : Line 12 removed
 Zara/Injuries/ActiveInjury.cs : Line 8 removed
 Zara/Diseases/ActiveDisease.cs : Line 11 removed
