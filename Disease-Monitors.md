@@ -1,4 +1,6 @@
 Zara has disease monitors. These are nodes that analyze environment (temperature, humidity) and/or player state and/or player consumed items and trigger different diseases if needed.\
+Some diseases (like [Hypothermia](https://github.com/vagrod/zara/wiki/How-Hypothermia-Works) and [Hyperthermia](https://github.com/vagrod/zara/wiki/How-Hyperthermia-Works)) are totally relying on their disease monitors in order to work, because these are completely bound to the [environment](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description) and player's [warmth level](https://github.com/vagrod/zara/wiki/What-Is-Warmth-Level-and-How-Is-It-Calculated) and have no actual medical treatment.
+
 All disease monitors derive from [DiseaseMonitorBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/DiseaseMonitorBase.cs) abstract base class which has virtual **Check** and **OnConsumeItem** methods.
 
 **Check** method is being called by [HealthController](https://github.com/vagrod/zara/wiki/Health-Controller) every [HealthUpdateInterval](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L22) real seconds.
