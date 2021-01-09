@@ -2,11 +2,12 @@
 - [Carrying weight](https://github.com/vagrod/zara/wiki/About-inventory-weight) now affects fatigue and stamina when walking/running or swimming
 - Wind speed affects [drying rate](https://github.com/vagrod/zara/wiki/What-Is-Wetness-Level-and-How-Is-It-Calculated) as well
 - Inventory [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) method will correctly deal with passing fresh food item when there are no actual fresh pieces left. It will switch to spoiled automatically (if any).
+- Behavior change: inventory [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) called with the food item will not automatically add new gathering info entry.
 
 #### List of changed files in comparison to v1.04:
 ```
 Zara/HealthEngine/HealthController.cs
-Zara/Inventory/InventoryController.cs (changes in TryUse method)
+Zara/Inventory/InventoryController.cs (changes in TryUse, AddItem methods)
 Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs
 Zara/Essentials/StateManaging/Snippets/InventoryHealthEffectsSnippet.cs
 Zara/Essentials/StateManaging/Contracts/InventoryHealthEffectsContract.cs
