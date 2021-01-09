@@ -1,6 +1,8 @@
 `IPlayerStatus` interface gives Zara access to the basic information about the character: is he walking, is he running, is he swimming, is he under water. This interface also has `IsLimping` property and information about player's walking, crouching and running speeds.
 For more information on how to work with `IsLimping`, `RunSpeed`, `WalkSpeed`, `CrouchSpeed` properties see [here](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement).
 
+Below is a simplest implementation of `IPlayerStatus`: 
+
 ``` csharp
 using ZaraEngine.Player;
 
