@@ -1,4 +1,5 @@
-**IMPORTANT: every percents in Zara are measured in 0-100 int scale!**
+**IMPORTANT: every percents in Zara are measured in 0-100 int scale!**\
+(except the [rain intensity](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description) value that is in `0..1` scale)
 
 Very often you need to trigger some event according to its probability of happening. For this purpose **WillHappen** extension method for **int** type exists. It takes one argument -- probability percent (**int**, 0 to 100) and returns **bool**.\
 For example,
