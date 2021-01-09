@@ -7,6 +7,8 @@ All disease monitors derive from [DiseaseMonitorBase](https://github.com/vagrod/
 
 **OnConsumeItem** method is getting called every time player eats something (call comes from [InventoryController](https://github.com/vagrod/zara/wiki/Inventory-Controller) [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) method). 
 
+[FoodPoisoning monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/FoodPoisoningMonitor.cs) monitors what food player consumed and decides to spawn (or not to spawn) the [FoodPoisoning](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Descriptions/FoodPoisoning.cs) disease.
+
 Every disease monitor has access to a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller) instance via local protected **_gc** variable. Using [IGameController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/IGameController.cs), monitor can look at any game node to decide whether or not it should trigger particular disease.\
 To add a new disease monitor, describe it in a class that inherits [DiseaseMonitorBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/DiseaseMonitorBase.cs), override methods you need, then add its instance to [DiseaseMonitorsNode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/DiseaseMonitorsNode.cs) class to a _**monitors** list in a class constructor. Be sure co correctly [save and load](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load)) its state.
 
