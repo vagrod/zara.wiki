@@ -7,8 +7,6 @@ All disease monitors derive from [DiseaseMonitorBase](https://github.com/vagrod/
 
 **OnConsumeItem** method is getting called every time player eats something (call comes from [InventoryController](https://github.com/vagrod/zara/wiki/Inventory-Controller) [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) method). 
 
-[FoodPoisoning monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/FoodPoisoningMonitor.cs) monitors what food player consumed and decides to spawn (or not to spawn) the [FoodPoisoning](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Descriptions/FoodPoisoning.cs) disease.
-
 Every disease monitor has access to a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller) instance via local protected **_gc** variable. Using [IGameController](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/IGameController.cs), monitor can look at any game node to decide whether or not it should trigger particular disease.\
 To add a new disease monitor, describe it in a class that inherits [DiseaseMonitorBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/DiseaseMonitorBase.cs), override methods you need, then add its instance to [DiseaseMonitorsNode](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/DiseaseMonitorsNode.cs) class to a _**monitors** list in a class constructor. Be sure co correctly [save and load](https://github.com/vagrod/zara/wiki/State-Managing-(Save-and-Load)) its state.
 
@@ -21,5 +19,7 @@ Here is generic disease monitor task (on the example of [FluMonitor](https://git
 [Angina disease monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/AnginaMonitor.cs) also looks into what player consumed and when:
 - If [environment temperature](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description) is low enough, and player consumed some kind of [liquid](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/WaterVesselItemBase.cs), monitor looks at its [last boil time](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/WaterVesselItemBase.cs#L25). 
 - Overall chance of activating (or spawning) `Angina` disease after player drinking something, depends on the environment temperature and how "hot/warm" consumed liquid is -- depending on its boil time. This chance is additionally increased if player already has active `Flu`.
+
+[FoodPoisoning monitor](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Monitors/FoodPoisoningMonitor.cs) monitors what food player consumed and decides to spawn (or not to spawn) the [FoodPoisoning](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Diseases/Descriptions/FoodPoisoning.cs) disease.
 
 These are only examples, and you can write any crazy logic in your own disease monitors :)
