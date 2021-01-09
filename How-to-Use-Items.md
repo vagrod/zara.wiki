@@ -64,8 +64,7 @@ Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controlle
 Piece from a fresh group is taken, and fresh group pieces count inside this inventory item decremented.\
 For example, if we have [Meat](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) with 3 fresh pieces and 4 spoiled pieces, we will end up with the [Meat](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/Food/Meat.cs) item with 2 fresh pieces and 4 spoiled.\
 If fresh pieces count became `0`, [UsedAll](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L823) will be returned. Otherwise [UsedSingle](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L822) will be returned.\
-If item with `IsSpoiled=false` is passed, and fresh pieces count is `0`, then [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) will try to use one piece from the spoiled group.\
-If item with `IsSpoiled=true` is passed, and spoiled pieces count is `0`, then [InsufficientResources](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L824) will be returned even if item has something in the fresh group.
+If fresh pieces count is `0`, then [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) will try to use one piece from the spoiled group.
 
 #### If you [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) spoiled item
 Piece from a spoiled group is taken, and spoiled group pieces count inside this inventory item decremented.\
