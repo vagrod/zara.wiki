@@ -22,7 +22,7 @@ var combinatoryResult = ZaraEngine.Inventory.InventoryItemsCombinatoryFactory.In
 var availabilityResult = _gc.Inventory.CheckCombinationForResourcesAvailability(combinationId);
 ...
 ```
-The `availabilityResult` (instance of [InventoryCombinatoryResult](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L777-L791)) contains [Result](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L790) property of type [CombinatoryResult enum](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L780-L785) -- that's what we need. We can check it:
+The `availabilityResult` (instance of [InventoryCombinatoryResult](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L802-L816)) contains [Result](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L815) property of type [CombinatoryResult enum](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L805-L810) -- that's what we need. We can check it:
 ``` csharp
 if(availabilityResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
 ...
@@ -34,13 +34,13 @@ With `combinationId` selected by user in hand, we can do actual crafting:
 ``` csharp
 var craftResult = _gc.Inventory.TryCombine(combinationId, checkOnly: false);
 ```
-`craftResult` is also already familiar [InventoryCombinatoryResult](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L777-L791) and contains same [Result](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L790) property -- as we saw in `availabilityResult`.\
+`craftResult` is also already familiar [InventoryCombinatoryResult](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.csL802-L816) and contains same [Result](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L815) property -- as we saw in `availabilityResult`.\
 Now we can check if crafting was successful:
 ``` csharp
 if(craftResult.Result == InventoryCombinatoryResult.CombinatoryResult.Allowed){
 ...
 ```
-**Important!** `TryCombine` (if succeed and if `checkOnly` set to **false**) will add resulted item into your inventory automatically. You **do not need** to call [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L591-L626).
+**Important!** `TryCombine` (if succeed and if `checkOnly` set to **false**) will add resulted item into your inventory automatically. You **do not need** to call [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L625-L651).
 
-The resulted item can be accessed via the [ResultedItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L788) property. [ResultedItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L788) can be null if combination is resulted in a special action and did not produce anything new (more on this [here](https://github.com/vagrod/zara/wiki/How-To-Add-a-New-Crafting-Combination)).\
-To check, what resources and how many of them were wasted on this crafting action, you can refer to [ResourcesWasteInfo](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L789) property of the `craftResult`.
+The resulted item can be accessed via the [ResultedItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L813) property. [ResultedItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L813) can be null if combination is resulted in a special action and did not produce anything new (more on this [here](https://github.com/vagrod/zara/wiki/How-To-Add-a-New-Crafting-Combination)).\
+To check, what resources and how many of them were wasted on this crafting action, you can refer to [ResourcesWasteInfo](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L814) property of the `craftResult`.
