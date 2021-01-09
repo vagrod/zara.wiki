@@ -3,7 +3,7 @@
 - [New]: Wind speed affects [drying rate](https://github.com/vagrod/zara/wiki/What-Is-Wetness-Level-and-How-Is-It-Calculated) as well
 - [Bugfix] Inventory [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L429) method will correctly deal with passing fresh food item when there are no actual fresh pieces left. It will switch to spoiled automatically (if any).
 - [Behavior change]: inventory [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) called with the food item will not automatically add new gathering info entry.
-- [Bugfix]: [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) did not calculate new inventory weight if added item kind was already in the inventory
+- [Bugfix]: [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) will recalculate new inventory weight if added item kind does already exist in the inventory.
 
 #### List of changed files in comparison to v1.04:
 ```
