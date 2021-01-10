@@ -5,7 +5,7 @@
 
 #### List of changed files in comparison to v1.05:
 ```
-Zara/Inventory/InventoryController.cs : WasteItem, TryUse, RebuildCache methods
+Zara/Inventory/InventoryController.cs : WasteItem, TryUse, RebuildCache methods altered
 Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs
 Zara/Player/BodyStatusController.cs
 Zara/Player/WetnessController.cs 
