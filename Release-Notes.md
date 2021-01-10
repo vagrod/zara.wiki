@@ -5,6 +5,13 @@
 - [Bugfix]: [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) will recalculate new inventory weight if added item kind does already exist in the inventory.
 - [Behavior change]: Inventory [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L607-L633) called with the food item will not automatically add new gathering info entry.
 
+Breaking changes:
+- [Drink](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L41) event now has `water` parameter
+- [InjectionApplied](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L57) event now has `bodyPart` parameter, `appliance` changed type to `IInventoryItem`
+- [Eat](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L42) event added
+- [PillTaken](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L43) event added
+- [ApplianceTaken](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L44) event added
+
 #### List of changed files in comparison to v1.04:
 ```
 Zara/HealthEngine/HealthController.cs
@@ -13,6 +20,7 @@ Zara/HealthEngine/SideEffects/InventoryHealthEffectsController.cs
 Zara/Essentials/StateManaging/Snippets/InventoryHealthEffectsSnippet.cs
 Zara/Essentials/StateManaging/Contracts/InventoryHealthEffectsContract.cs
 Zara/Player/WetnessController.cs
+Zara/Events.cs
 
 Removed unnecessary Serializable attributes here:
 Zara/Inventory/InventoryController.cs : Line 12 removed
