@@ -6,7 +6,11 @@
   </tr>
 </table>
 
-[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)
+[Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How To set up PlayerStatus class](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How To set up WeatherDescription class](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description)\
+&nbsp;&nbsp;&nbsp;&nbsp;[How To set up GameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Subscribing To Zara Events](https://github.com/vagrod/zara/wiki/Handling-Zara-Events)
 
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)\
 [More about inventory weight](https://github.com/vagrod/zara/wiki/About-inventory-weight)\
