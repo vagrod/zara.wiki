@@ -47,6 +47,14 @@ var countOfPieces = 3;
 
 foodItem.AddGatheringInfo(_gc.WorldTime.Value, countOfPieces);
 ```
+
+To put new spoiled piece of food into the item, you need to call method above but passing time that is less than current game time minus [MinutesUntilSpoiled](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/FoodItemBase.cs#L54) minutes.
+``` csharp
+var countOfPieces = 3;
+
+foodItem.AddGatheringInfo(_gc.WorldTime.Value.AddHours(-10), countOfPieces);
+```
+
 This will add `3` pieces to the fresh group.\
 To get fresh food item of a particular type from the inventory, call
 ``` csharp
