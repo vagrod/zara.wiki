@@ -20,7 +20,7 @@ If **checkOnly** is **true**, then [TryUse](https://github.com/vagrod/zara/blob/
 These items (for example, needle and thread) are not affected by [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L431-L454), and always will return [UsedSingle](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L919).
 
 ### How WaterVesselItem items are treated
-Detailed info see [here](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
+Any item that derives from [WaterVesselItemBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/WaterVesselItemBase.cs) is expected to be [Count](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/IInventoryItem.cs#L10) of `1`, because it contains *N* doses of liquid inside, and can be empty.\
 To fill your water vessel with water, call
 ``` csharp
 flaskWithWater.FillUp(WorldTime.Value);
