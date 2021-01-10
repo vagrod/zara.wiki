@@ -8,7 +8,7 @@ Clothes inventory items are derived from the [ClothesItemBase](https://github.co
 - [ColdResistance](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L29) -- describes cold resistance of this item, in percents
 - [CanBeTool](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L31-L34) -- describes whether the item can be also a tool
 
-Clothes item's [Name](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/IInventoryItem.cs#L9) property must exactly match its class name in order for clothes groups to work correctly.
+Clothes item's [Name](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/IInventoryItem.cs#L9) property must exactly match its class name in order for clothes groups to work correctly. Clothes items must also reside in the `ZaraEngine.Inventory` namespace.
 
 How to put clothes on and off see [here](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress).
 
