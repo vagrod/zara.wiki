@@ -1,5 +1,6 @@
 ### not yet released:
 - [WasteItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L281) bug fixed for food items when item count can be set to negative value.
+- [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L431-L454) bug fixed when after wasting food item inventory weight and availability cache was not refreshed
 - [ClothesGroups](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs) can now handle [multiple-persons](https://github.com/vagrod/zara/wiki/.NetCore-Demo-Notes) scenario.
 
 #### List of changed files in comparison to v1.05:
