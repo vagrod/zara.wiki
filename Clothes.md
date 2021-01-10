@@ -31,7 +31,7 @@ Groups = new List<ClothesGroup>(new[]
    }, 
 });
 ```
-Members of a group are not actual inventory items, but **string**s, their **Name**s.
+Members of a group are not actual inventory items, but **string**s, their **class names**, like `Scarf`.
 
 ### How to use?
 To check if player has a complete set of clothes, call
