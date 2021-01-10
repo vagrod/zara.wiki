@@ -1,3 +1,13 @@
+### not yet released:
+- [WasteItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L281) bug fixed for food items when item count can be set to negative value.
+- [ClothesGroups](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs) can now handle [multiple-persons](https://github.com/vagrod/zara/wiki/.NetCore-Demo-Notes) scenario.
+
+#### List of changed files in comparison to v1.05:
+```
+Zara/Inventory/InventoryController.cs : WasteItem method
+Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs
+```
+
 ### **v1.05** ([current](https://github.com/vagrod/zara/releases/tag/1.05)):
 - [New]: [Carrying weight](https://github.com/vagrod/zara/wiki/About-inventory-weight) now affects fatigue and stamina when walking/running or swimming
 - [New]: Wind speed affects [drying rate](https://github.com/vagrod/zara/wiki/What-Is-Wetness-Level-and-How-Is-It-Calculated) as well
