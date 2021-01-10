@@ -55,7 +55,7 @@ var countOfPieces = 2;
 
 foodItem.AddGatheringInfo(_gc.WorldTime.Value.AddHours(-10), countOfPieces);
 ```
-This will add `2` pieces to the spoiled group.\
+This will add `2` pieces to the spoiled group.
 
 To get fresh food item of a particular type from the inventory, call
 ``` csharp
