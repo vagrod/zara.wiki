@@ -6,11 +6,15 @@
   </tr>
 </table>
 
+### Setting up
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How To set up PlayerStatus class](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How To set up WeatherDescription class](https://github.com/vagrod/zara/wiki/Setting-Up-Weather-Description)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How To set up GameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Subscribing To Zara Events](https://github.com/vagrod/zara/wiki/Handling-Zara-Events)
+
+### Basics
+[Handling probabilities](https://github.com/vagrod/zara/wiki/Handling-Probabilities)
 
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)\
 [More about inventory weight](https://github.com/vagrod/zara/wiki/About-inventory-weight)\
@@ -27,7 +31,7 @@
 
 [Can I use multiple instances of Zara (multiple "persons")?](https://github.com/vagrod/zara/wiki/.NetCore-Demo-Notes)
 
-How To...?\
+### How To...
 &nbsp;&nbsp;&nbsp;&nbsp;[... sleep](https://github.com/vagrod/zara/wiki/How-To-Sleep)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... read health status](https://github.com/vagrod/zara/wiki/How-To-Read-Vitals)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... spawn a Disease](https://github.com/vagrod/zara/wiki/How-To-Spawn-a-Disease)\
@@ -42,7 +46,7 @@ How To...?\
 &nbsp;&nbsp;&nbsp;&nbsp;[... tweak under-water health effects](https://github.com/vagrod/zara/wiki/Underwater-Side-Effects)\
 &nbsp;&nbsp;&nbsp;&nbsp;[... save and load engine state](https://github.com/vagrod/zara/wiki/How-To-Save-and-Load-Engine-State)
 
-More In-Depth:\
+### More In-Depth
 &nbsp;&nbsp;&nbsp;&nbsp;[How Inventory Engine works](https://github.com/vagrod/zara/wiki/Inventory-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How Health Engine works](https://github.com/vagrod/zara/wiki/Health-Controller)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[How Diseases work](https://github.com/vagrod/zara/wiki/Diseases)\
