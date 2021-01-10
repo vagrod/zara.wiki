@@ -1,10 +1,10 @@
 Every clothes item belongs to player's [inventory](https://github.com/vagrod/zara/wiki/Inventory-Controller).\
 Clothes inventory items are derived from the [ClothesItemBase](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs) and have the following additional properties:
-- [ClothesType](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L17) -- from [ClothesTypes](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L6) enum
+- [ClothesType](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L17-L20) -- from [ClothesTypes](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L6-L15) enum
 - [Order](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L22) -- order of an clothes item on a body
 - [WaterResistance](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L27) -- describes water resistance of this item, in percents
-- [ColdResistance](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L32) -- describes cold resistance of this item, in percents
-- [CanBeTool](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L37) -- describes whether the item can be also a tool
+- [ColdResistance](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L29) -- describes cold resistance of this item, in percents
+- [CanBeTool](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/ClothesItemBase.cs#L31-L34) -- describes whether the item can be also a tool
 
 How to put clothes on and off see [here](https://github.com/vagrod/zara/wiki/How-To-Dress-and-Undress).
 
