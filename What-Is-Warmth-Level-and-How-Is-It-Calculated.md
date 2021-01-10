@@ -1,4 +1,4 @@
-_All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)_
+*All `_gc` references in these examples are instances of a [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)*
 
 Warmth level describes, how warm our character feels. This score depends on:
 - Air Temperature
