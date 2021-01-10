@@ -9,7 +9,7 @@ It contains the following public properties:
   - For everything else we count weight as **[weight per unit] * [units count]**
 - [RoughWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L14) (cached [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64). It is updated only on every inventory change and is not as precise as [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64). Use this instead of [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64) if you need to access weight frequently and do not need gram-to-gram precision)
 
-**IMPORTANT!** If you are altering [Items](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L140) collection (adding or removing items) on your own without the methods below, be sure to `rebuild availability cache and refresh inventory weight` by calling 
+**IMPORTANT!** If you are altering [Items](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L140) collection (adding or removing items) on your own without the methods below, be sure to `rebuild availability cache and refresh inventory weight` by calling `RebuildCache` and `RefreshRoughWeight` respectively.
 
 This class has public methods:
 - [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L716-L742)
