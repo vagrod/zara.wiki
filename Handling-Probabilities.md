@@ -9,18 +9,6 @@ if (50.WillHappen()) {
 ```
 means that condition is satisfied approximately in every 50% of calls.
 
-Try not to bury probabilities deep inside your methods, use class-level constants for this. Good example of the "right" way of using probabilities -- is **HealthController** class.
-
-Example:
-``` csharp
-private const int ProbabilityOfRain = 60;
-```
-and then somewhere in some method:
-``` csharp
-if (ProbabilityOfRain.WillHappen()) {
-...
-```
-
 `0.WillHappen()` will always return <font color="blue">false</font>.\
 `100.WillHappen()` will always return <font color="blue">true</font>.
 
