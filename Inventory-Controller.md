@@ -9,6 +9,8 @@ It contains the following public properties:
   - For everything else we count weight as **[weight per unit] * [units count]**
 - [RoughWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L14) (cached [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64). It is updated only on every inventory change and is not as precise as [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64). Use this instead of [CurrentWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L16-L64) if you need to access weight frequently and do not need gram-to-gram precision)
 
+**IMPORTANT!** If you are altering [Items](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L140) collection (adding or removing items) on your own without the methods below, be sure to `rebuild availability cache and refresh inventory weight` by calling 
+
 This class has public methods:
 - [AddItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L716-L742)
 - [GetByName](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L368-L396)
@@ -19,6 +21,8 @@ This class has public methods:
 - [TryCombine](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L228-L274)
 - [TryUse](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L431-L454)
 - [GetItemCompleteName](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L218-L226)
+- [RebuildCache](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L816-L821)
+- [RefreshRoughWeight](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/InventoryController.cs#L823-L826)
 
 **AddItem** adds a given item to inventory and rebuilds cache.
 
@@ -31,6 +35,10 @@ This class has public methods:
 **CountOf** returns count of a given item kind or 0.
 
 **HasItem** checks if player has given inventory item (using cache).
+
+**RebuildCache** rebuilds availability cache for `HasItem` method.
+
+**RefreshRoughWeight** forces to recalculate cached inventory weight.
 
 **TryCombine** executes given items combination, adds resulted item to inventory using **AddItem** method, and returns **InventoryCombinatoryResult**.  Method can be called in **checkOnly** mode which will not affect inventory in any way, but will return **InventoryCombinatoryResult** anyway. Items that implement [IInventoryInfiniteItem]([IInventoryInfiniteItem](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Inventory/Descriptions/IInventoryInfiniteItem.cs))  interface will not be affected.
 
