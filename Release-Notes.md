@@ -6,6 +6,8 @@
 ```
 Zara/Inventory/InventoryController.cs : WasteItem method
 Zara/Inventory/Descriptions/Clothes/ClothesGroups.cs
+Zara/Player/BodyStatusController.cs
+Zara/Player/WetnessController.cs 
 ```
 
 ---
