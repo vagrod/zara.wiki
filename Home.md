@@ -17,6 +17,7 @@
 [Handling probabilities](https://github.com/vagrod/zara/wiki/Handling-Probabilities)
 
 [How Zara controls player's Movement?](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement)\
+[Setting up player movement speed](https://github.com/vagrod/zara/wiki/Player-speed)\
 [More about inventory weight](https://github.com/vagrod/zara/wiki/About-inventory-weight)\
 [Will my custom Disease / Injury / Inventory Item be automatically Saved and Loaded?](https://github.com/vagrod/zara/wiki/Add-Stuff-to-State-Saving-and-Loading)\
 [How Disease treatment works?](https://github.com/vagrod/zara/wiki/How-disease-treatment-works)\
