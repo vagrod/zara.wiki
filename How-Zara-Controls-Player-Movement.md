@@ -9,4 +9,5 @@ These changes should affect your [IPlayerStatus](https://github.com/vagrod/zara/
 - **ApplyMovementSpeedDelta** adds delta to the existing run, walk and crouch speed (if not null; if null -- no change)
 - **ReportLimpingState** should set [IPlayerStatus.IsLimping](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Player/IPlayerStatus.cs#L10) property
 
-See [example from the demo](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/ZaraEventsListener.cs#L76-L104).
+See [example from the demo](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/ZaraEventsListener.cs#L76-L104).\
+If you want to change baseline movement values, do it [here](https://github.com/vagrod/zara/wiki/Player-speed).
