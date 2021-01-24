@@ -1,0 +1,1 @@
+Player's walking, running and crouching speeds are [controlled by Zara](https://github.com/vagrod/zara/wiki/How-Zara-Controls-Player-Movement). To change the speed baseline values, navigate to [this HealthController part](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/HealthEngine/HealthController.cs#L90-L95) and change those constants to your liking.
