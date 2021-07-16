@@ -68,9 +68,9 @@ IInventoryItem
                      |             |                |____ InventoryInfiniteConsumableToolItemBase
                      |             |                |____ WaterVesselItemBase
                      |             |____ InventoryMedicalItemBase
-                     |             |                |____ InventoryInfiniteMedicalItemBase
-                     |             |____ InventoryMedicalToolItemBase
-                     |                              |____ InventoryInfiniteMedicalToolItemBase
+                     |                              |____ InventoryInfiniteMedicalItemBase
+                     |                              |____ InventoryMedicalToolItemBase
+                     |                                           |____ InventoryInfiniteMedicalToolItemBase
                      |____ InventoryToolItemBase
                      |             |____ InventoryInfiniteToolItemBase
                      |____ InventoryHandheldItemBase
