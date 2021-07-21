@@ -1,7 +1,7 @@
 Zara will trigger the 
-- [MovementSpeedChange](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L56)
-- [ApplyMovementSpeedDelta](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L57)
-- [ReportLimpingState](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L58)
+- [MovementSpeedChange](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L59)
+- [ApplyMovementSpeedDelta](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L60)
+- [ReportLimpingState](https://github.com/vagrod/zara/blob/master/zara-demo-unity/Assets/Zara/Events.cs#L61)
 
 [events](https://github.com/vagrod/zara/wiki/Handling-Zara-Events) to notify outside game that player's movement should be altered.
 These changes should affect your [IPlayerStatus](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status) object:
