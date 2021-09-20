@@ -6,6 +6,8 @@
   </tr>
 </table>
 
+![YouTube](http://imw.su/yt--24.png) Video Tutorial (YouTube): [link to the playlist](https://youtube.com/playlist?list=PLfoHacQlYzziLtmwfMQiQkCwYztZ-FNMa)
+
 ### Setting up
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
 &nbsp;&nbsp;&nbsp;&nbsp;[How To set up PlayerStatus class](https://github.com/vagrod/zara/wiki/Setting-Up-Player-Status)\
