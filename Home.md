@@ -6,7 +6,7 @@
   </tr>
 </table>
 
-![YouTube](http://imw.su/yt--24.png) Video Tutorial (YouTube): [link to the playlist](https://youtube.com/playlist?list=PLfoHacQlYzziLtmwfMQiQkCwYztZ-FNMa)
+![YouTube](https://github.com/user-attachments/assets/4fbb4c6e-223a-4662-96a3-aa4f20e160d4) Video Tutorial (YouTube): [link to the playlist](https://youtube.com/playlist?list=PLfoHacQlYzziLtmwfMQiQkCwYztZ-FNMa)
 
 ### Setting up
 [Getting Started](https://github.com/vagrod/zara/wiki/Getting-Started)\
