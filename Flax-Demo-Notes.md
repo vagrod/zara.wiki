@@ -1,6 +1,6 @@
 [This demo](https://github.com/vagrod/zara/tree/master/zara-demo-flax) shows an example how you can use Zara in your Flax project.
 
-![Zara Engine Flax Demo](http://imw.su/zara-flax-demo.png)
+![Zara Engine Flax Demo](https://github.com/user-attachments/assets/e6c6afab-622e-4d37-b096-afa8cf53253c)
 
 This example uses the [PlayerActor](https://github.com/vagrod/zara/blob/master/zara-demo-flax/Source/Game/PlayerActor.cs) script that implements the [IGameController](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller) interface directly (just like in [Unity demo](https://github.com/vagrod/zara/wiki/Setting-Up-Game-Controller)). Here we [initialize our weather](https://github.com/vagrod/zara/blob/master/zara-demo-flax/Source/Game/PlayerActor.cs#L60-L62), setting up our game time and updating it. And of course we're [initializing Zara randomizer](https://github.com/vagrod/zara/blob/master/zara-demo-flax/Source/Game/PlayerActor.cs#L42).
 
