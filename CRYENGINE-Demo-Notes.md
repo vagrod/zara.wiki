@@ -1,6 +1,6 @@
 [This example](https://github.com/vagrod/zara/tree/master/zara-demo-cryengine) demonstrates the basic set up you need to start using Zara in your CRYENGINE project.
 
-![CRYENGINE Zara Demo](http://imw.su/cryengine-demo.png)
+![CRYENGINE Zara Demo](https://github.com/user-attachments/assets/aba95567-0732-47e7-86d9-f47082d591d3)
 
 ---
 **IMPORTANT:**
